@@ -1,0 +1,1518 @@
+"id","site","job_url","job_url_direct","title","company","location","date_posted","job_type","salary_source","interval","min_amount","max_amount","currency","is_remote","job_level","job_function","listing_type","emails","description","company_industry","company_url","company_logo","company_url_direct","company_addresses","company_num_employees","company_revenue","company_description","skills","experience_range","company_rating","company_reviews_count","vacancy_count","work_from_home_type"
+"li-4304605717","linkedin","https://www.linkedin.com/jobs/view/4304605717","","Software Engineer I","Twitch","San Francisco, CA","2025-10-14","fulltime","description","yearly",99500.0,200000.0,"USD",False,"not applicable","Engineering and Information Technology","","","**About Us**
+Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.
+  
+  
+We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process.
+  
+  
+**About The Role**
+We are seeking Software Development Engineers to join our Video Platform team. This team is responsible for building and maintaining the systems that ensure that Twitch can deliver the best possible video experience to Viewers and Creators. You will be part of a larger team of Software Developers and partner with Product Managers, Technical Program Managers and other engineering teams from across the business.
+  
+  
+You can work in San Francisco, CA or Irvine, CA.
+  
+  
+**You Will:**
+
+* Build and maintain the services that power Twitch’s video platform
+* Collaborate effectively with product managers, program managers and other engineering teams at Twitch
+* Contribute positively to Twitch’s engineering culture
+
+**You Have:**
+
+* 1+ years of experience developing software in a professional environment
+* Proficient coding skills in modern languages and frameworks
+* Proven ability with algorithms, data structures, data modeling, and schema design
+* Minimum of Bachelor’s degree in Computer Science or equivalent experience
+
+**Bonus Points**
+
+* Experience with languages/frameworks we use at Twitch: Golang, Typescript/React
+* Familiarity with video delivery concepts and systems
+* Familiarity with AWS’ Interactive Video Service
+* Familiarity with Twitch, gaming, and/or streaming on Twitch
+
+**Perks**
+
+* Medical, Dental, Vision & Disability Insurance
+* 401(k)
+* Maternity & Parental Leave
+* Flexible PTO
+* Amazon Employee Discount
+
+*Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.*
+*Pursuant to the Los Angeles Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.*
+Job ID: TW8938
+  
+  
+*Our compensation reflects the cost of labor across several US geographic markets. The base pay for this position ranges from our lowest geographic market up to our highest geographic market. Pay is based on a number of factors including market location and may vary depending on job-related knowledge, skills, and experience. Amazon is a total compensation company. Dependent on the position offered, equity, sign-on payments, and other forms of compensation may be provided as part of a total compensation package, in addition to a full range of medical, financial, and/or other benefits. This position will remain open until filled. For more information, please visit https://www.twitch.tv/jobs/en/#learn-more. Applicants should apply via our internal or external career site.*
+US Pay Per Year
+  
+  
+$99,500—$200,000 USD
+  
+  
+*Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.*
+*Twitch values your privacy. Please consult our Candidate Privacy Notice, for information about how we collect, use, and disclose personal information of our candidates.*","Technology, Information and Internet","https://www.linkedin.com/company/twitch-tv","https://media.licdn.com/dms/image/v2/D560BAQHbYCvrNGC17g/company-logo_100_100/company-logo_100_100/0/1695062101897/twitch_tv_logo?e=2147483647&v=beta&t=uqZASN7sr7mZBei_6o-tFrTEho8x-ttcnGLk4zejrSg","","","","","","","","","","",""
+"li-4314207634","linkedin","https://www.linkedin.com/jobs/view/4314207634","https://www.ycombinator.com/companies/starsling/jobs/me10NJD-full-stack-software-engineer-new-grad?utm_source=syn_li&urlHash=fd14","Full-Stack Software Engineer (New Grad)","StarSling (YC X25)","Palo Alto, CA","2025-10-14","fulltime","","","","","",False,"entry level","Engineering and Information Technology","","","We’re looking for a Full-Stack Software Engineer (New Grad) with experience building AI applications to join our team in the San Francisco Bay Area. As a new grad we don’t expect you to have much experience, but you must have at least
+**one public project on GitHub that you built**
+(not a fork). This can be a hackathon project, side project, or something you just built for fun. The most important thing is that you’ve built an app end-to-end (ideally an AI application that has been used by people). When applying, please include a link to a project you’ve built.
+  
+  
+At StarSling we're focused on making all the annoying tasks outside of your code editor fully agentic; everything from deployment to performance, incidents, and bugs. We’re building
+**Cursor for DevOps**
+(more details here).
+  
+  
+You'll be working directly with me (Daniel). Before StarSling, I was the Engineering Manager at Netflix working on
+**the most used internal tool across all of Netflix’s 3K+ engineers**
+and tens of thousands of microservices — an internal developer portal called Netflix Console. Earlier in my career I was an engineer on Facebook’s AI Camera team and helped build the mobile computer vision library that currently powers camera effects for 100M+ DAUs across IG, FB, and WhatsApp. I’m obsessed with helping every engineer be more productive.
+  
+  
+You’ll also be working directly with my co-founder Yonas. Before StarSling, Yonas was the Founder & CEO of StackShare, a developer community used by over
+**40 million developers**
+. He raised $12M as a first-time founder and did founder sales to get them to just under $1M ARR with their enterprise product before selling the company last year. He’s obsessed with creating product experiences that developers love and building community.
+  
+  
+💻 What You’ll Own
+  
+  
+
+* Event-driven backend: Architect our Node.js / Next.js / TypeScript and Supabase stack. Design schemas, event flows and ingest dev tools webhooks to power a real-time personalized engineering portal.
+* LLM Agentic Workflows: Build a system of agents — MCP, tool use, memory, retry logic, context updates, feedback mechanisms.
+* Agent Experience (AX): Create intuitive product interfaces for human-agent interactions. Explore and iterate with engineers to find the right interaction paradigm to productivity work with a digital co-pilot.
+* System Design & Technical Strategy: Work directly with me to determine the best technical path that balances moving fast and scaling to many customers using different dev tools. Determine how we integrate and support the open-source community.
+
+✅ This IS for you if
+  
+  
+
+* You’re a full-stack 0-to-1 builder who has shipped a complete application.
+* You have a genuine curiosity about agentic product experiences and are excited about understanding the impact of AI on engineering users.
+* You’re a previous founder or founding engineer. You have built something from scratch that people use or pay for.
+* You’re unusually obsessed with hard problems. Your current skills or even what you've done before is less important than your ability to go all-in and accomplish anything that you set your mind to.
+* You’re comfortable with ambiguity and adapting to dynamic priorities. You need to have good judgement to know when to let little fires burn and when to immediately jump in.
+* You have excellent communication and candor. You’ll be communicating directly with engineers and collaborating with us on key decisions.
+* You care about helping swamped engineers fight through the schlep of software development. If that's not an exciting mission for you, it will be hard to stay motivated through the inevitable highs and lows.
+* You have grit and perseverance. You should accustomed to picking between hard options and pushing through it.
+* You can work in the US long-term. You are a US citizen or green card holder that can start quickly and work with StarSling over many years.
+
+❌ This IS NOT for you if
+  
+  
+
+* You’re not based in The Bay Area (we’ll be a team of four if you join so we’ll be sitting next to each other everyday)
+* You’re not willing to work six days per week (we take Sundays off)
+* You’re not excited about using codegen tools like Cursor, Windsurf, Claude Code, etc.
+* You’re not comfortable deleting 80%-90% of the code that you write.
+* You’re not comfortable with ambiguity and rapid context-switching.
+* You don’t like candor- receiving and giving direct, honest feedback.
+* You need a well defined structure or career ladder.
+
+🌍 The Opportunity
+  
+  
+
+* Work alongside two experienced co-founders - one who built and sold a dev tools startup and one who led the engineering effort to create the same product we’re creating at scale
+* Get experience across the startup stack - you’ll be doing customer support, bug squashing, user interviews, events, and everything else along with writing code
+* Be one of the first employees of the next dev tools category leader - we’re not just building a dev tool, we’re building an engineering platform that every company in Silicon Valley will be using and paying for","Software Development","https://www.linkedin.com/company/starslingdev","https://media.licdn.com/dms/image/v2/D4E0BAQHWwVS0-E14rw/company-logo_100_100/B4EZbWl3GRGkAU-/0/1747356971671/starslingdev_logo?e=2147483647&v=beta&t=Bxp8K1kpLQVASAtYh5V2nsU2QdUbCuUMzOgdKDliH8Y","","","","","","","","","","",""
+"li-4314214384","linkedin","https://www.linkedin.com/jobs/view/4314214384","","Full-Stack Software Engineer (New Grad)","StarSling (YC X25)","Menlo Park, CA","2025-10-14","fulltime","","","","","",False,"entry level","Engineering and Information Technology","","","We’re looking for a Full-Stack Software Engineer (New Grad) with experience building AI applications to join our team in the San Francisco Bay Area. As a new grad we don’t expect you to have much experience, but you must have at least
+**one public project on GitHub that you built**
+(not a fork). This can be a hackathon project, side project, or something you just built for fun. The most important thing is that you’ve built an app end-to-end (ideally an AI application that has been used by people). When applying, please include a link to a project you’ve built.
+  
+  
+At StarSling we're focused on making all the annoying tasks outside of your code editor fully agentic; everything from deployment to performance, incidents, and bugs. We’re building
+**Cursor for DevOps**
+(more details here).
+  
+  
+You'll be working directly with me (Daniel). Before StarSling, I was the Engineering Manager at Netflix working on
+**the most used internal tool across all of Netflix’s 3K+ engineers**
+and tens of thousands of microservices — an internal developer portal called Netflix Console. Earlier in my career I was an engineer on Facebook’s AI Camera team and helped build the mobile computer vision library that currently powers camera effects for 100M+ DAUs across IG, FB, and WhatsApp. I’m obsessed with helping every engineer be more productive.
+  
+  
+You’ll also be working directly with my co-founder Yonas. Before StarSling, Yonas was the Founder & CEO of StackShare, a developer community used by over
+**40 million developers**
+. He raised $12M as a first-time founder and did founder sales to get them to just under $1M ARR with their enterprise product before selling the company last year. He’s obsessed with creating product experiences that developers love and building community.
+  
+  
+💻 What You’ll Own
+  
+  
+
+* Event-driven backend: Architect our Node.js / Next.js / TypeScript and Supabase stack. Design schemas, event flows and ingest dev tools webhooks to power a real-time personalized engineering portal.
+* LLM Agentic Workflows: Build a system of agents — MCP, tool use, memory, retry logic, context updates, feedback mechanisms.
+* Agent Experience (AX): Create intuitive product interfaces for human-agent interactions. Explore and iterate with engineers to find the right interaction paradigm to productivity work with a digital co-pilot.
+* System Design & Technical Strategy: Work directly with me to determine the best technical path that balances moving fast and scaling to many customers using different dev tools. Determine how we integrate and support the open-source community.
+
+✅ This IS for you if
+  
+  
+
+* You’re a full-stack 0-to-1 builder who has shipped a complete application.
+* You have a genuine curiosity about agentic product experiences and are excited about understanding the impact of AI on engineering users.
+* You’re a previous founder or founding engineer. You have built something from scratch that people use or pay for.
+* You’re unusually obsessed with hard problems. Your current skills or even what you've done before is less important than your ability to go all-in and accomplish anything that you set your mind to.
+* You’re comfortable with ambiguity and adapting to dynamic priorities. You need to have good judgement to know when to let little fires burn and when to immediately jump in.
+* You have excellent communication and candor. You’ll be communicating directly with engineers and collaborating with us on key decisions.
+* You care about helping swamped engineers fight through the schlep of software development. If that's not an exciting mission for you, it will be hard to stay motivated through the inevitable highs and lows.
+* You have grit and perseverance. You should accustomed to picking between hard options and pushing through it.
+* You can work in the US long-term. You are a US citizen or green card holder that can start quickly and work with StarSling over many years.
+
+❌ This IS NOT for you if
+  
+  
+
+* You’re not based in The Bay Area (we’ll be a team of four if you join so we’ll be sitting next to each other everyday)
+* You’re not willing to work six days per week (we take Sundays off)
+* You’re not excited about using codegen tools like Cursor, Windsurf, Claude Code, etc.
+* You’re not comfortable deleting 80%-90% of the code that you write.
+* You’re not comfortable with ambiguity and rapid context-switching.
+* You don’t like candor- receiving and giving direct, honest feedback.
+* You need a well defined structure or career ladder.
+
+🌍 The Opportunity
+  
+  
+
+* Work alongside two experienced co-founders - one who built and sold a dev tools startup and one who led the engineering effort to create the same product we’re creating at scale
+* Get experience across the startup stack - you’ll be doing customer support, bug squashing, user interviews, events, and everything else along with writing code
+* Be one of the first employees of the next dev tools category leader - we’re not just building a dev tool, we’re building an engineering platform that every company in Silicon Valley will be using and paying for","Software Development","https://www.linkedin.com/company/starslingdev","https://media.licdn.com/dms/image/v2/D4E0BAQHWwVS0-E14rw/company-logo_100_100/B4EZbWl3GRGkAU-/0/1747356971671/starslingdev_logo?e=2147483647&v=beta&t=Bxp8K1kpLQVASAtYh5V2nsU2QdUbCuUMzOgdKDliH8Y","","","","","","","","","","",""
+"li-4314096878","linkedin","https://www.linkedin.com/jobs/view/4314096878","","Full-Stack Software Engineer (New Grad)","StarSling (YC X25)","San Mateo, CA","2025-10-14","fulltime","","","","","",False,"entry level","Engineering and Information Technology","","","We’re looking for a Full-Stack Software Engineer (New Grad) with experience building AI applications to join our team in the San Francisco Bay Area. As a new grad we don’t expect you to have much experience, but you must have at least
+**one public project on GitHub that you built**
+(not a fork). This can be a hackathon project, side project, or something you just built for fun. The most important thing is that you’ve built an app end-to-end (ideally an AI application that has been used by people). When applying, please include a link to a project you’ve built.
+  
+  
+At StarSling we're focused on making all the annoying tasks outside of your code editor fully agentic; everything from deployment to performance, incidents, and bugs. We’re building
+**Cursor for DevOps**
+(more details here).
+  
+  
+You'll be working directly with me (Daniel). Before StarSling, I was the Engineering Manager at Netflix working on
+**the most used internal tool across all of Netflix’s 3K+ engineers**
+and tens of thousands of microservices — an internal developer portal called Netflix Console. Earlier in my career I was an engineer on Facebook’s AI Camera team and helped build the mobile computer vision library that currently powers camera effects for 100M+ DAUs across IG, FB, and WhatsApp. I’m obsessed with helping every engineer be more productive.
+  
+  
+You’ll also be working directly with my co-founder Yonas. Before StarSling, Yonas was the Founder & CEO of StackShare, a developer community used by over
+**40 million developers**
+. He raised $12M as a first-time founder and did founder sales to get them to just under $1M ARR with their enterprise product before selling the company last year. He’s obsessed with creating product experiences that developers love and building community.
+  
+  
+💻 What You’ll Own
+  
+  
+
+* Event-driven backend: Architect our Node.js / Next.js / TypeScript and Supabase stack. Design schemas, event flows and ingest dev tools webhooks to power a real-time personalized engineering portal.
+* LLM Agentic Workflows: Build a system of agents — MCP, tool use, memory, retry logic, context updates, feedback mechanisms.
+* Agent Experience (AX): Create intuitive product interfaces for human-agent interactions. Explore and iterate with engineers to find the right interaction paradigm to productivity work with a digital co-pilot.
+* System Design & Technical Strategy: Work directly with me to determine the best technical path that balances moving fast and scaling to many customers using different dev tools. Determine how we integrate and support the open-source community.
+
+✅ This IS for you if
+  
+  
+
+* You’re a full-stack 0-to-1 builder who has shipped a complete application.
+* You have a genuine curiosity about agentic product experiences and are excited about understanding the impact of AI on engineering users.
+* You’re a previous founder or founding engineer. You have built something from scratch that people use or pay for.
+* You’re unusually obsessed with hard problems. Your current skills or even what you've done before is less important than your ability to go all-in and accomplish anything that you set your mind to.
+* You’re comfortable with ambiguity and adapting to dynamic priorities. You need to have good judgement to know when to let little fires burn and when to immediately jump in.
+* You have excellent communication and candor. You’ll be communicating directly with engineers and collaborating with us on key decisions.
+* You care about helping swamped engineers fight through the schlep of software development. If that's not an exciting mission for you, it will be hard to stay motivated through the inevitable highs and lows.
+* You have grit and perseverance. You should accustomed to picking between hard options and pushing through it.
+* You can work in the US long-term. You are a US citizen or green card holder that can start quickly and work with StarSling over many years.
+
+❌ This IS NOT for you if
+  
+  
+
+* You’re not based in The Bay Area (we’ll be a team of four if you join so we’ll be sitting next to each other everyday)
+* You’re not willing to work six days per week (we take Sundays off)
+* You’re not excited about using codegen tools like Cursor, Windsurf, Claude Code, etc.
+* You’re not comfortable deleting 80%-90% of the code that you write.
+* You’re not comfortable with ambiguity and rapid context-switching.
+* You don’t like candor- receiving and giving direct, honest feedback.
+* You need a well defined structure or career ladder.
+
+🌍 The Opportunity
+  
+  
+
+* Work alongside two experienced co-founders - one who built and sold a dev tools startup and one who led the engineering effort to create the same product we’re creating at scale
+* Get experience across the startup stack - you’ll be doing customer support, bug squashing, user interviews, events, and everything else along with writing code
+* Be one of the first employees of the next dev tools category leader - we’re not just building a dev tool, we’re building an engineering platform that every company in Silicon Valley will be using and paying for","Software Development","https://www.linkedin.com/company/starslingdev","https://media.licdn.com/dms/image/v2/D4E0BAQHWwVS0-E14rw/company-logo_100_100/B4EZbWl3GRGkAU-/0/1747356971671/starslingdev_logo?e=2147483647&v=beta&t=Bxp8K1kpLQVASAtYh5V2nsU2QdUbCuUMzOgdKDliH8Y","","","","","","","","","","",""
+"li-4314202662","linkedin","https://www.linkedin.com/jobs/view/4314202662","https://www.ycombinator.com/companies/starsling/jobs/me10NJD-full-stack-software-engineer-new-grad?utm_source=syn_li&urlHash=fd14","Full-Stack Software Engineer (New Grad)","StarSling (YC X25)","Redwood City, CA","2025-10-14","fulltime","","","","","",False,"entry level","Engineering and Information Technology","","","We’re looking for a Full-Stack Software Engineer (New Grad) with experience building AI applications to join our team in the San Francisco Bay Area. As a new grad we don’t expect you to have much experience, but you must have at least
+**one public project on GitHub that you built**
+(not a fork). This can be a hackathon project, side project, or something you just built for fun. The most important thing is that you’ve built an app end-to-end (ideally an AI application that has been used by people). When applying, please include a link to a project you’ve built.
+  
+  
+At StarSling we're focused on making all the annoying tasks outside of your code editor fully agentic; everything from deployment to performance, incidents, and bugs. We’re building
+**Cursor for DevOps**
+(more details here).
+  
+  
+You'll be working directly with me (Daniel). Before StarSling, I was the Engineering Manager at Netflix working on
+**the most used internal tool across all of Netflix’s 3K+ engineers**
+and tens of thousands of microservices — an internal developer portal called Netflix Console. Earlier in my career I was an engineer on Facebook’s AI Camera team and helped build the mobile computer vision library that currently powers camera effects for 100M+ DAUs across IG, FB, and WhatsApp. I’m obsessed with helping every engineer be more productive.
+  
+  
+You’ll also be working directly with my co-founder Yonas. Before StarSling, Yonas was the Founder & CEO of StackShare, a developer community used by over
+**40 million developers**
+. He raised $12M as a first-time founder and did founder sales to get them to just under $1M ARR with their enterprise product before selling the company last year. He’s obsessed with creating product experiences that developers love and building community.
+  
+  
+💻 What You’ll Own
+  
+  
+
+* Event-driven backend: Architect our Node.js / Next.js / TypeScript and Supabase stack. Design schemas, event flows and ingest dev tools webhooks to power a real-time personalized engineering portal.
+* LLM Agentic Workflows: Build a system of agents — MCP, tool use, memory, retry logic, context updates, feedback mechanisms.
+* Agent Experience (AX): Create intuitive product interfaces for human-agent interactions. Explore and iterate with engineers to find the right interaction paradigm to productivity work with a digital co-pilot.
+* System Design & Technical Strategy: Work directly with me to determine the best technical path that balances moving fast and scaling to many customers using different dev tools. Determine how we integrate and support the open-source community.
+
+✅ This IS for you if
+  
+  
+
+* You’re a full-stack 0-to-1 builder who has shipped a complete application.
+* You have a genuine curiosity about agentic product experiences and are excited about understanding the impact of AI on engineering users.
+* You’re a previous founder or founding engineer. You have built something from scratch that people use or pay for.
+* You’re unusually obsessed with hard problems. Your current skills or even what you've done before is less important than your ability to go all-in and accomplish anything that you set your mind to.
+* You’re comfortable with ambiguity and adapting to dynamic priorities. You need to have good judgement to know when to let little fires burn and when to immediately jump in.
+* You have excellent communication and candor. You’ll be communicating directly with engineers and collaborating with us on key decisions.
+* You care about helping swamped engineers fight through the schlep of software development. If that's not an exciting mission for you, it will be hard to stay motivated through the inevitable highs and lows.
+* You have grit and perseverance. You should accustomed to picking between hard options and pushing through it.
+* You can work in the US long-term. You are a US citizen or green card holder that can start quickly and work with StarSling over many years.
+
+❌ This IS NOT for you if
+  
+  
+
+* You’re not based in The Bay Area (we’ll be a team of four if you join so we’ll be sitting next to each other everyday)
+* You’re not willing to work six days per week (we take Sundays off)
+* You’re not excited about using codegen tools like Cursor, Windsurf, Claude Code, etc.
+* You’re not comfortable deleting 80%-90% of the code that you write.
+* You’re not comfortable with ambiguity and rapid context-switching.
+* You don’t like candor- receiving and giving direct, honest feedback.
+* You need a well defined structure or career ladder.
+
+🌍 The Opportunity
+  
+  
+
+* Work alongside two experienced co-founders - one who built and sold a dev tools startup and one who led the engineering effort to create the same product we’re creating at scale
+* Get experience across the startup stack - you’ll be doing customer support, bug squashing, user interviews, events, and everything else along with writing code
+* Be one of the first employees of the next dev tools category leader - we’re not just building a dev tool, we’re building an engineering platform that every company in Silicon Valley will be using and paying for","Software Development","https://www.linkedin.com/company/starslingdev","https://media.licdn.com/dms/image/v2/D4E0BAQHWwVS0-E14rw/company-logo_100_100/B4EZbWl3GRGkAU-/0/1747356971671/starslingdev_logo?e=2147483647&v=beta&t=Bxp8K1kpLQVASAtYh5V2nsU2QdUbCuUMzOgdKDliH8Y","","","","","","","","","","",""
+"li-4311918147","linkedin","https://www.linkedin.com/jobs/view/4311918147","","Software Engineer I (entry)","Jerry","Palo Alto, CA","2025-10-14","fulltime","","","","","",False,"entry level","Engineering and Information Technology","","recruiting@jerry.ai","👋 Hi there! If you're looking to make a real-world impact fast while leveling up your skills in a high-growth startup, we might be the right place for you!
+  
+  
+**🚗 Why join Jerry?**
+We’re Jerry, and we’re building the first AI-powered AllCar™ app to completely rethink what it means to own a car. Car insurance, maintenance, repairs, financing—we’re simplifying it all into one seamless mobile experience. Our users already save over $1,000/year with us, and we’ve grown revenue 60x in the last 5 years.
+  
+  
+Now we’re scaling from 5M to 50M users, and we need sharp, curious engineers located in the SF area to help us get there.
+  
+  
+**🌟 Here’s What You’ll Get**
+✅ Impact from Day One — you’ll be writing production code within your first few weeks.
+  
+  
+✅ Backed and booming — we’ve raised $240M+ and are cash-flow positive.
+  
+  
+✅ Modern tech stack — React, Node, Python, AWS, TypeScript, and more.
+  
+  
+✅ Mentorship + learning — work with top engineers from companies like Nvidia, TikTok, and Cepton.
+  
+  
+✅ Merit-based growth — no seniority theater here. You grow fast if you deliver and learn fast.
+  
+  
+🫵
+**What you’ll be working on**
+You’ll join one of our engineering pods (core app, retention, automation) depending on your interests and skills. Every team ships regularly, works closely with product, and contributes to a mission that matters.
+  
+  
+We don’t expect you to know everything on day one, but we do expect:
+  
+  
+
+* A love for learning
+* Comfort with ambiguity
+* Hustle and curiosity
+* Pride in building high-quality, user-first software
+
+**💻 Our Stack**
+
+* Frontend: React, React Native
+* Backend: NodeJS + TypeScript
+* Infra: AWS, Go, Python, Docker, CI/CD
+* Data: Redis, Postgres, DynamoDB, Clickhouse
+* AI/ML: Python pipelines, LLM integrations, internal models
+
+You don’t need to know it all—but if some of that excites you, let’s talk.
+  
+  
+**🚀 What We’re Looking For**
+
+* Bachelor’s degree in Computer Science, Engineering, or a related field
+* Internship, co-op, or side project experience is a plus—but not required
+* Eagerness to learn, build, and grow
+
+*While we appreciate your interest and application, only applicants under consideration will be contacted.*
+*Jerry.ai is proud to be an Equal Employment Opportunity employer. We prohibit discrimination based on race, religion, color, national origin, sex, pregnancy, reproductive health decisions or related medical conditions, sexual orientation, gender identity, gender expression, age, veteran status, disability, genetic information, or other characteristics protected by applicable local, state or federal laws.*
+*Jerry.ai is committed to providing reasonable accommodations for individuals with disabilities in our job application process. If you need assistance or an accommodation due to a disability, please contact us at*
+*recruiting@jerry.ai*
+*The successful candidate’s starting pay will fall within the pay range listed on this job posting, determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Ranges are market-dependent and may be modified in the future. In addition to base salary, the compensation may include opportunities for equity grants.*
+*We offer a comprehensive benefits package to regular employees, including health, dental, and vision coverage, paid time off, paid parental leave, 401(K) plan with employer matching, and wellness benefits, among others. Equity opportunities may also be part of your total rewards package. Part-time, contract, or freelance roles may not be eligible for certain benefits.*
+**About Jerry.ai**
+Jerry.ai is America’s first and only super app to radically simplify car ownership. We are redefining how people manage owning a car, one of their most expensive and time-consuming assets.
+  
+  
+Backed by artificial intelligence and machine learning, Jerry.ai simplifies and automates owning and maintaining a car while providing personalized services for all car owners' needs. We spend every day innovating and improving our AI-powered app to provide the best possible experience for our customers. From car insurance and financing to maintenance and safety, Jerry.ai does it all.
+  
+  
+We are the #1 rated and most downloaded app in our category with a 4.7 star rating in the App Store. We have more than 5 million customers — and we’re just getting started.
+  
+  
+Jerry.ai was founded in 2017 by serial entrepreneurs and has raised more than $240 million in financing.
+  
+  
+Join our team and work with passionate, curious and egoless people who love solving real-world problems. Help us build a revolutionary product that’s disrupting a massive market.","Software Development","https://www.linkedin.com/company/jerryinc","https://media.licdn.com/dms/image/v2/C560BAQFn2QCrOCDMwg/company-logo_100_100/company-logo_100_100/0/1630648185818/jerryinc_logo?e=2147483647&v=beta&t=av36t83Kd04m6aR-OU4KCi1lrpySrASAdTcDVKhzXsY","","","","","","","","","","",""
+"li-4314669647","linkedin","https://www.linkedin.com/jobs/view/4314669647","","Software Engineer","Atreo.io","San Francisco, CA","2025-10-14","fulltime","description","yearly",90000.0,130000.0,"USD",False,"mid-senior level","Engineering and Information Technology","","","**Click Here to Apply**
+**Applicants must be based in the U.S. and eligible to work without visa sponsorship.**
+**Overview**
+Atreo, a revolutionary startup SaaS RTSM company, is committed to modernizing and simplifying the clinical trials process through our advanced RTSM technology. Our mission is to create the go-to RTSM platform for the pharmaceutical and biotech industries, delivering meaningful advantages and efficiencies to both clients and internal teams. We aim to build a strong foundation for clinical trial success in close partnership with our clients.
+  
+  
+Atreo is growing quickly, and we’re looking for engineers who want to use technology to improve lives. You’ll help build a modern, cloud-based RTSM platform that transforms how clinical trials are run—making complex processes simpler, faster, and more efficient so new therapies can reach patients sooner.
+  
+  
+**Responsibilities**
+
+* Design and implement new product features using modern cloud technologies
+* Build performant, maintainable code that follows industry best practices
+* Support deployed products throughout the SDLC, including production environments
+* Write thorough unit and integration tests to ensure reliability and scalability
+
+**Proficiencies**
+
+* Experienced with both front-end and back-end development
+* Strong communication skills with the ability to work effectively with both technical and non-technical stakeholders
+* Familiar with Agile methodologies and iterative development processes
+* Capable of independent problem solving and proposing efficient, high-value solutions
+* Keeps current with emerging technologies and evaluates their applicability to Atreo’s product
+
+**Technical Proficiencies**
+
+* C# REST APIs on .NET 8, ReactJS with DevExtreme and Vite
+* AWS RDS with Postgres 17, working with complex relational schemas of 500+ tables
+* EF Core with a code-first approach, optimizing LINQ queries for performant SQL
+* AWS ECS, ECR, and CloudFront for hosting and deployment
+* Git for source control, containerization, and CI/CD pipelines
+
+**Professional Requirements**
+
+* Bachelor’s degree in Computer Science or related field, or equivalent experience
+* Minimum of 3 years of professional software development experience
+* Authorized to work in the United States without sponsorship
+
+**Click Here to Apply**
+The base salary band for this position is $90,000-$130,000","Software Development","https://www.linkedin.com/company/atreo-io","https://media.licdn.com/dms/image/v2/C560BAQHBkh66MehFBQ/company-logo_100_100/company-logo_100_100/0/1645489119559/atreo_io_logo?e=2147483647&v=beta&t=6xhnI4XBKesYlaGXc-JdZuUdjmRHPssOf_41YMap6Qg","","","","","","","","","","",""
+"li-4304196359","linkedin","https://www.linkedin.com/jobs/view/4304196359","https://www.pinterestcareers.com/jobs/7210881/software-engineer-intern-2026/?source=linkedin_limited_listing&utm_source=linkedin_limited_listing&urlHash=LOP3","Software Engineer Intern 2026","Pinterest","Palo Alto, CA","2025-10-14","internship","description","monthly",8250.0,11000.0,"USD",False,"mid-senior level","Engineering and Information Technology","","","**About Pinterest**
+Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
+  
+  
+Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible.
+  
+  
+We’re looking for inquisitive, collaborative interns to join our engineering teams. Working closely with mentors and product, design, data, and back‑end engineers, you’ll learn how large‑scale systems operate and play a meaningful role in building new technologies, features, and tools. Expect real projects, supportive teammates, and plenty of opportunities to explore ideas that make a difference for our teams and Pinners.
+  
+  
+**What You’ll Do**
+
+* Demonstrate accountability and quality in your work while receiving support and guidance from your mentor, manager, and peers
+* Execute scoped technical tasks end-to-end to help build the future of Pinterest
+* Deliver code that is well-documented, tested, and operable
+* Communicate new ideas and opinions with candor as you grow both professionally and personally through learning and development opportunities
+* Collaborate with your team and contribute to real projects that impact Pinterest
+* Opportunities to interact with leaders and employees across Pinterest and to participate in a variety of optional company events
+
+**What We’re Looking For**
+
+* This position requires current enrollment in a school or education program in which the individual is working towards a Bachelor's or Master’s in Computer Science (CS) or a related technical field
+* Obtain Master’s in Computer Science or a related technical field by June 2028
+* 2-3 years of completed CS classes (Intro to CS and Algorithms, Advanced Algorithms, Operating Systems and Data Structures are all great!)
+* Ability to demonstrate an understanding of computer science fundamentals, including data structures and algorithms
+* Experience with JavaScript, CSS, C++, HTML, Python, Java, or Go as we use a variety of programming languages and tools
+* Non-academic coding experience (i.e. hack-a-thons, code challenges, personal projects, GitHub, Open Source, volunteer coding experience, conference participation, etc.)
+* You have current authorization to work in the US and will not require employer visa sponsorship now or in the future
+* Demonstrated curiosity and a desire to tackle and solve complex problems
+
+**We Offer 2 Internship Start Dates**
+
+* May 18, 2026 - August 7, 2026
+* June 15, 2026 - September 4, 2026
+
+**In-Office Requirement**
+
+* We let the type of work you do guide the collaboration style. That means we're not always working in an office, but we continue to gather for key moments of collaboration and connection.
+* This role will need to be in the office for in-person collaboration [1-2 times per week] and therefore needs to be in a commutable distance from one of the following offices [San Francisco, Palo Alto].
+
+**Relocation Statement:**
+
+* This position may be eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.
+
+At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.
+  
+  
+Information regarding the culture at Pinterest and benefits available for this position can be found here.
+  
+  
+**US based applicants only**
+The minimum and maximum salary for this position is $8,250 - $11,000 monthly.
+  
+  
+**Our Commitment To Inclusion**
+Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support.","Technology, Information and Internet, Software Development, and IT Services and IT Consulting","https://www.linkedin.com/company/pinterest","https://media.licdn.com/dms/image/v2/D4E0BAQFiwsk1pTWN1g/company-logo_100_100/company-logo_100_100/0/1713892956828/pinterest_logo?e=2147483647&v=beta&t=gCdtp7uy_wcK96b83RC0VogNWc9od6d_1iNLbrawiPc","","","","","","","","","","",""
+"li-4195259082","linkedin","https://www.linkedin.com/jobs/view/4195259082","","Software Engineer, Fullstack","Glean","","2025-10-13","fulltime","description","yearly",140000.0,265000.0,"USD",False,"mid-senior level","Engineering and Information Technology","","","**About Glean**
+Founded in 2019, Glean is an innovative AI-powered knowledge management platform designed to help organizations quickly find, organize, and share information across their teams. By integrating seamlessly with tools like Google Drive, Slack, and Microsoft Teams, Glean ensures employees can access the right knowledge at the right time, boosting productivity and collaboration. The company’s cutting-edge AI technology simplifies knowledge discovery, making it faster and more efficient for teams to leverage their collective intelligence.
+  
+  
+Glean was born from Founder & CEO Arvind Jain’s deep understanding of the challenges employees face in finding and understanding information at work. Seeing firsthand how fragmented knowledge and sprawling SaaS tools made it difficult to stay productive, he set out to build a better way - an AI-powered enterprise search platform that helps people quickly and intuitively access the information they need. Since then, Glean has evolved into the leading Work AI platform, combining enterprise-grade search, an AI assistant, and powerful application- and agent-building capabilities to fundamentally redefine how employees work.
+  
+  
+**About The Role**
+Glean is looking for creative engineers to own and launch delightful user facing features. In a rapidly growing startup, this entails developing ideas with product managers and designers to best balance engineering constraints with requirements, delivering intuitive experiences that run in modern mobile and desktop browsers.
+  
+  
+**You Will**
+
+* Oversee the entirety of your greenfield features from inception to implementation, experimentation, launch and beyond
+* Work with designers, product managers, data scientists, and other engineers to understand our problem space and create elegant solutions
+* Architect REST APIs that are backed by stable, scalable server side implementations and maximize web client flexibility for rapidly meeting evolving product requirements
+* Write robust code that’s efficient, easy to read, maintain and test
+* Mentor more junior engineers or learn from battle tested ones
+
+**About You**
+
+* BA/BS in computer science, or related degree
+* Experience of building and shipping scalable features across frontend and backend
+* Thrive in a customer-focused, tight-knit and cross-functional environment
+* A proactive and positive attitude to lead, learn, troubleshoot and take ownership of both small tasks and large features
+* A user-centric and empathetic mentality for building products
+* Experience on a consumer grade web app frontend, preferably React based
+* Love authoring easy-to-hold and future-proof REST APIs, OpenAPI is a plus
+* Experience building distributed CRUD level functionality, ideally both SQL and NoSQL
+* Comfortable in or desire to master Golang, Java and TypeScript
+
+**Location:**
+
+* This role is hybrid (3 days a week in either our San Francisco or Palo Alto office)
+
+**Compensation & Benefits**
+The standard base salary range for this position is $140,000 - $265,000 annually. Compensation offered will be determined by factors such as location, level, job-related knowledge, skills, and experience. Certain roles may be eligible for variable compensation, equity, and benefits.
+  
+  
+We offer a comprehensive benefits package including competitive compensation, Medical, Vision, and Dental coverage, generous time-off policy, and the opportunity to contribute to your 401k plan to support your long-term goals. When you join, you'll receive a home office improvement stipend, as well as an annual education and wellness stipends to support your growth and wellbeing. We foster a vibrant company culture through regular events, and provide healthy lunches daily to keep you fueled and focused.
+  
+  
+We are a diverse bunch of people and we want to continue to attract and retain a diverse range of people into our organization. We're committed to an inclusive and diverse company. We do not discriminate based on gender, ethnicity, sexual orientation, religion, civil or family status, age, disability, or race.","Software Development","https://www.linkedin.com/company/gleanwork","https://media.licdn.com/dms/image/v2/C560BAQH8sZuW2WzLDQ/company-logo_100_100/company-logo_100_100/0/1647448995044/gleanwork_logo?e=2147483647&v=beta&t=Aklui211WSSXBgiNgGaLdX9Flcp1jyC4v12thmMnltI","","","","","","","","","","",""
+"li-4083049098","linkedin","https://www.linkedin.com/jobs/view/4083049098","https://nuro.ai/careersitem?gh_jid=6422484&gh_src=bcd22a501us&urlHash=zJlK","Software Engineer, Map Platform","Nuro","Mountain View, CA","2025-10-13","fulltime","","","","","",False,"mid-senior level","Engineering and Information Technology","","","**Who We Are**
+Nuro is a self-driving technology company on a mission to make autonomy accessible to all. Founded in 2016, Nuro is building the world’s most scalable driver, combining cutting-edge AI with automotive-grade hardware. Nuro licenses its core technology, the Nuro Driver™, to support a wide range of applications, from robotaxis and commercial fleets to personally owned vehicles. With technology proven over years of self-driving deployments, Nuro gives the automakers and mobility platforms a clear path to AVs at commercial scale, empowering a safer, richer, and more connected future.
+  
+  
+**About The Role**
+The Mapping team in Nuro takes a machine learning first path to unblock geographic capability with lower costs. This team plays a crucial role in the advancement of autonomous driving systems by creating and improving different components in the full lifecycle of ML models for multiple teams in this organization. We are searching for an engineer with experience building reliable and scalable machine learning infrastructure and a strong desire to contribute to the future of robot navigation for logistics and transportation.
+  
+  
+**About The Work**
+
+* Mainly focus on building and improving HD map generation and release pipelines.
+* Develop scalable workflows to manage first party and third party map data.
+* Develop and manage APIs for internal users to access data.
+* Improve and refactor existing workflows to boost efficiency.
+* Engage with other mapping teams to help identify issues and establish long-term relationships that include knowledge sharing.
+
+**About You**
+
+* BS in Computer Science, Robotics or another quantitative area.
+* You have experience in one or more of the following areas: large-scale distributed systems; data storage and processing systems; advanced algorithms using C++ and Python; multithreading, and software performance tuning and optimization.
+* Ability to efficiently develop, debug, and support new technologies in a changing environment.
+* Strong problem-solving skills and ability to write production-quality, clean code.
+
+At Nuro, your base pay is one part of your total compensation package. For this position, the reasonably expected base pay range is between $152,000 and $228,000 for the level at which this job has been scoped. Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills. In the event that you are considered for a different level, a higher or lower pay range would apply. This position is also eligible for an annual performance bonus, equity, and a competitive benefits package.
+  
+  
+*At Nuro, we celebrate differences and are committed to a diverse workplace that fosters inclusion and psychological safety for all employees. Nuro is proud to be an equal opportunity employer and expressly prohibits any form of workplace discrimination based on race, color, religion, gender, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other legally protected characteristics.*","Software Development","https://www.linkedin.com/company/nuro-inc.","https://media.licdn.com/dms/image/v2/C560BAQHahNycmNp6Gg/company-logo_100_100/company-logo_100_100/0/1630638403898/nuro_inc_logo?e=2147483647&v=beta&t=3FVrqvduIGtnaH7-fVEnLalZbqxzzCLA1ALuQ76cgmc","","","","","","","","","","",""
+"li-4257356193","linkedin","https://www.linkedin.com/jobs/view/4257356193","","Software Engineer - Recent Grad 2026","Kikoff","San Francisco, CA","2025-10-13","fulltime","","","","","",False,"internship","Engineering and Information Technology","","","Calling all 2026 grads who are looking for fast personal and career growth in consumer fintech. Skip the bureaucracy of a big company and work with a seasoned startup product and engineering team. We balance best practices from our experience in post-IPO companies with the familiar intuition that comes from pre-IPO zero-to-one work. Our mission is to create fair, effective, and simple financial pathways to help 100M Americans reach their financial goals. Investors include Lightspeed, Coatue and GGV. Founders are serial entrepreneurs who co-founded and served as C-suite executives at 3 FinTech unicorns.
+  
+  
+Our backend is written in Ruby on Rails on AWS, using lots of vanilla infrastructure. Our frontend and mobile apps are written in ReactJS on Vercel and Flutter. Strong internships and general open-source experience are necessary, but familiarity with our particular stack is preferred.
+  
+  
+**Kikoff: A FinTech Unicorn Powering Financial Progress with AI**
+At Kikoff, our mission is to provide radically affordable financial tools to help consumers achieve financial security. We're a profitable, high growth FinTech unicorn serving millions of people, many of whom are building credit or navigating life paycheck to paycheck. With innovative technology and AI, we simplify credit building, reduce debt, and expand access to financial opportunities to those who need them the most. Founded in 2019, Kikoff is headquartered in San Francisco and backed by top-tier VC investors and NBA star Stephen Curry.
+  
+  
+**Why Kikoff**
+This is a consumer fintech startup, and you will be working with serial entrepreneurs who have built strong consumer brands and innovative products. We value extreme ownership, clear communication, a strong sense of craftsmanship, and the desire to create lasting work and work relationships. Yes, you can build an exciting business AND have real-life real-customer impact.
+  
+  
+🏥 Medical, dental, and vision coverage - Kikoff covers the full cost of health insurance for the employee!
+  
+  
+📈 Stock Options
+  
+  
+🏝 Flexible vacation policy to help you recharge
+  
+  
+💰 US salary range for this full-time position consists of base + equity + benefits","Software Development","https://www.linkedin.com/company/getkikoff","https://media.licdn.com/dms/image/v2/C560BAQGpx_YxWYk8Sg/company-logo_100_100/company-logo_100_100/0/1642698763799/getkikoff_logo?e=2147483647&v=beta&t=4zxWbfsdb7-j9x1USbVXE94OR42CVGYbAbBPDU_B-O8","","","","","","","","","","",""
+"li-4213057493","linkedin","https://www.linkedin.com/jobs/view/4213057493","","Full Stack Software Engineer - Starfleet","xAI","Palo Alto, CA","2025-10-13","fulltime","description","yearly",180000.0,440000.0,"USD",False,"entry level","Engineering and Information Technology","","","**About xAI**
+  
+
+xAI’s mission is to create AI systems that can accurately understand the universe and aid humanity in its pursuit of knowledge.
+
+  
+
+Our team is small, highly motivated, and focused on engineering excellence. This organization is for individuals who appreciate challenging themselves and thrive on curiosity.
+
+  
+
+We operate with a flat organizational structure. All employees are expected to be hands-on and to contribute directly to the company’s mission. Leadership is given to those who show initiative and consistently deliver excellence. Work ethic and strong prioritization skills are important.
+
+  
+
+All engineers and researchers are expected to have strong communication skills. They should be able to concisely and accurately share knowledge with their teammates.
+
+**About the Team**
+  
+
+The Starfleet team is responsible for creating the tools and systems necessary to drive frontier model performance. We collaborate closely with our research teams and AI tutor teams to develop new solutions that accelerate research progress across model capabilities, evaluation, safety, and alignment.
+
+  
+**About the Role**
+  
+
+In this role you will:
+
+  
+
+  
+* Build features end-to-end: front-end, back-end, system design, debugging and testing
+  
+* Create innovative human data generation pipelines.
+  
+* Ensure that our overall data collection platform is secure, scalable, and delightful to use.
+  
+* Develop systems that improve our model’s reasoning and agentic capabilities
+  
+* Innovating new ideas that bring us closer to our goal: to develop AI systems that can accurately understand the universe and aid humanity in its pursuit of knowledge.
+  
+
+  
+
+Exceptional candidates may have:
+
+  
+
+  
+* Experience delivering high-quality web applications in rapidly changing environments - as a tech lead, former founder, etc.
+  
+* Experience collaborating in highly cross-functional environments
+  
+* Experience in connecting machine learning model behavior to data distribution and data quality
+  
+* Experience in building data-collection platforms
+  
+
+  
+**Tech Stack**
+  
+
+  
+* Typescript, Python, Rust
+  
+* React, Express, PostgreSQL
+  
+
+  
+**Location**
+  
+
+The role is based in the Bay Area [San Francisco and Palo Alto]. Candidates are expected to be located near the Bay Area or open to relocation.
+
+  
+**Interview Process**
+  
+
+After submitting your application, the team reviews your CV and statement of exceptional work. If your application passes this stage, you will be invited to a 15-minute interview (“phone interview”) during which a member of our team will ask some basic questions. If you clear the initial phone interview, you will enter the main process, which consists of four technical interviews:
+
+  
+
+  
+1. Coding assessment in a language of your choice.
+  
+2. Front end technical interview, in React/Typescript
+  
+3. Systems hands-on: Demonstrate practical skills in a live problem-solving session.
+  
+4. Meet the Team: Present your past exceptional work and your vision with xAI to a small audience.
+  
+
+  
+
+Our goal is to finish the main process within one week. All interviews will be conducted via Google Meet.
+
+  
+Annual Salary Range
+  
+
+$180,000 - $440,000 USD
+
+*xAI is an equal opportunity employer and does not unlawfully discriminate based on race, color, religion, ethnicity, ancestry, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, disability, medical conditions, genetic information, marital status, military or veteran status, or any other applicable legally protected characteristics.*
+
+  
+
+*Qualified applicants with arrest or conviction records will be considered for employment in accordance with all applicable federal, state, and local laws, including the San Francisco Fair Chance Ordinance, Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.*
+
+  
+
+***For Los Angeles County (unincorporated) Candidates:***
+
+  
+
+*xAI reasonably believes that criminal history may have a direct, adverse and negative relationship on the following job duties, potentially resulting in the withdrawal of a conditional offer of employment:*
+
+  
+
+  
+* *Access to information technology systems and confidential information, including proprietary and trade secret information, and/or user data;*
+  
+* *Interacting with internal and/or external clients and colleagues; and*
+  
+* *Exercising sound judgment.*
+  
+
+  
+
+California Consumer Privacy Act (CCPA) Notice","Technology, Information and Internet","https://www.linkedin.com/company/xai","https://media.licdn.com/dms/image/v2/D560BAQFGK5Kkd1nUlg/company-logo_100_100/company-logo_100_100/0/1738099065875/xai_logo?e=2147483647&v=beta&t=amK7u3-FiysFFYuhJkxR98gQFUjCzgudn14_jkq4twc","","","","","","","","","","",""
+"li-4314087760","linkedin","https://www.linkedin.com/jobs/view/4314087760","","Software Engineer","Docusign","San Francisco, CA","2025-10-13","fulltime","description","yearly",140000.0,225075.0,"USD",True,"mid-senior level","Engineering and Information Technology","","accommodations@docusign.com, taops@docusign.com","**Company Overview**
+Docusign brings agreements to life. Over 1.5 million customers and more than a billion people in over 180 countries use Docusign solutions to accelerate the process of doing business and simplify people’s lives. With intelligent agreement management, Docusign unleashes business-critical data that is trapped inside of documents. Until now, these were disconnected from business systems of record, costing businesses time, money, and opportunity. Using Docusign’s Intelligent Agreement Management platform, companies can create, commit, and manage agreements with solutions created by the #1 company in e-signature and contract lifecycle management (CLM).
+  
+  
+What you'll do
+  
+  
+Docusign is looking for a Software Engineer to join our development team in San Francisco or Seattle. This position will be part of a team working on Docusign's Unified Experiences. The team is focused on delivering reusable end-customer experiences to internal Docusign teams and external developer experiences including related App Model configurations.
+  
+  
+This position will demand critical thinking skills, ability to quickly understand existing systems, and the ability to work in agile environments. The individual will primarily be building for developers, an understanding of the developer ecosystem and an empathy for developers is valuable. If you have all that and a passion for building quality experiences to make it easier for customers to manage their agreement process, then we want to talk to you!
+  
+  
+This position is an individual contributor role reporting to the Sr. Manager, Engineering.
+  
+  
+**Responsibility**
+
+* Think about how to solve problems in scale
+* Develop high-quality, ship-ready code that is covered by a full test suite
+* Design and develop component based and scalable user interfaces and core functionality to allow customer administrators the ability to construct simple business processes without having to have coding expertise
+* Work with Product Management and other developers to understand and translate marketing requirements into design requirements and provide estimates for development
+* Work as part of a cross-site development team to drive design, implementation, testing and release of products
+
+Job Designation
+  
+  
+**Hybrid:**
+Employee divides their time between in-office and remote work. Access to an office location is required. (Frequency: Minimum 2 days per week; may vary by team but will be weekly in-office expectation)
+  
+  
+Positions at Docusign are assigned a job designation of either In Office, Hybrid or Remote and are specific to the role/job. Preferred job designations are not guaranteed when changing positions within Docusign. Docusign reserves the right to change a position's job designation depending on business needs and as permitted by local law.
+  
+  
+What you bring
+  
+  
+**Basic**
+
+* Bachelors or Masters in Computer Science, Electrical Engineering, Information Systems, Informatics or equivalent
+* 5+ years development experience or equivalent
+* Experience working with Javascript/TypeScript, React/Redux, or other modern programming languages
+
+**Preferred**
+
+* Experiences with the entire software development lifecycle, including version control (git), CICD pipelines, testing, and regional cloud deployments
+* Experience debugging high-priority production issues
+* Experience working in an Agile/Scrum environment
+* Excellent verbal and written communication skills
+* Ability to work in a dynamic, fast-moving environment, prioritize your work and manage your own time
+* A passion to learn new software technologies
+
+Wage Transparency
+  
+  
+Pay for this position is based on a number of factors including geographic location and may vary depending on job-related knowledge, skills, and experience.
+  
+  
+Based on applicable legislation, the below details pay ranges in the following locations:
+  
+  
+California: $140,000.00 - $225,075.00 base salary
+  
+  
+Washington, Maryland, New Jersey and New York (including NYC metro area): $133,800.00 - $197,750.00 base salary
+  
+  
+**This Role Is Also Eligible For The Following**
+
+* Bonus: Sales personnel are eligible for variable incentive pay dependent on their achievement of pre-established sales goals. Non-Sales roles are eligible for a company bonus plan, which is calculated as a percentage of eligible wages and dependent on company performance.
+* Stock: This role is eligible to receive Restricted Stock Units (RSUs).
+
+**Benefits**
+Global benefits provide options for the following:
+  
+  
+
+* Paid Time Off: earned time off, as well as paid company holidays based on region
+* Paid Parental Leave: take up to six months off with your child after birth, adoption or foster care placement
+* Full Health Benefits Plans: options for 100% employer paid and minimum employee contribution health plans from day one of employment
+* Retirement Plans: select retirement and pension programs with potential for employer contributions
+* Learning and Development: options for coaching, online courses and education reimbursements
+* Compassionate Care Leave: paid time off following the loss of a loved one and other life-changing events
+
+Life at Docusign
+  
+  
+**Working here**
+Docusign is committed to building trust and making the world more agreeable for our employees, customers and the communities in which we live and work. You can count on us to listen, be honest, and try our best to do what’s right, every day. At Docusign, everything is equal.
+  
+  
+We each have a responsibility to ensure every team member has an equal opportunity to succeed, to be heard, to exchange ideas openly, to build lasting relationships, and to do the work of their life. Best of all, you will be able to feel deep pride in the work you do, because your contribution helps us make the world better than we found it. And for that, you’ll be loved by us, our customers, and the world in which we live.
+  
+  
+**Accommodation**
+Docusign is committed to providing reasonable accommodations for qualified individuals with disabilities in our job application procedures. If you need such an accommodation, or a religious accommodation, during the application process, please contact us at accommodations@docusign.com.
+  
+  
+If you experience any issues, concerns, or technical difficulties during the application process please get in touch with our Talent organization at taops@docusign.com for assistance.
+  
+  
+Applicant and Candidate Privacy Notice
+  
+  
+States Not Eligible for Employment
+  
+  
+This position is not eligible for employment in the following states: Alaska, Hawaii, Maine, Mississippi, North Dakota, South Dakota, Vermont, West Virginia and Wyoming.
+  
+  
+Equal Opportunity Employer
+  
+  
+It's important to us that we build a talented team that is as diverse as our customers and where all employees feel a deep sense of belonging and thrive. We encourage great talent who bring a range of perspectives to apply for our open positions. Docusign is an Equal Opportunity Employer and makes hiring decisions based on experience, skill, aptitude and a can-do approach. We will not discriminate based on race, ethnicity, color, age, sex, religion, national origin, ancestry, pregnancy, sexual orientation, gender identity, gender expression, genetic information, physical or mental disability, registered domestic partner status, caregiver status, marital status, veteran or military status, or any other legally protected category.
+  
+  
+EEO Know Your Rights poster","Software Development","https://www.linkedin.com/company/docusign","https://media.licdn.com/dms/image/v2/D560BAQFJh4R0ibULEg/company-logo_100_100/company-logo_100_100/0/1712837162469/docusign_logo?e=2147483647&v=beta&t=Y-f3Qq3iOXvWBwbXRkBZlDyiYso6ADqLFZ_f5hsk1i8","","","","","","","","","","",""
+"li-4294691515","linkedin","https://www.linkedin.com/jobs/view/4294691515","","Software Engineer, New Grad","Stripe","San Francisco, CA","","fulltime","description","yearly",122100.0,134400.0,"USD",False,"entry level","Engineering and Information Technology","","","Who we are
+  
+  
+**About Stripe**
+Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.
+  
+  
+**About The Team**
+Stripe offers an interesting middle ground between joining a small startup and going to work for a multinational company. We have systems and processes optimized for early-career professionals. You will be in an environment that prizes rigor, discipline, and reliability—from our products, from our ways of working, and from our colleagues. You will learn how the best teams put together extremely reliable systems, and you will be responsible for operating these systems, with adequate backup when things get tough.
+  
+  
+What you’ll do
+  
+  
+As a company, we believe in end-to-end ownership of projects. For any given project, we have one person on point. While they don't necessarily have to do all the work themselves, it's their job to make sure all the work gets done. We launch betas and prototypes as early as we can. This helps ensure that we're building what users actually want. We contribute back to the community, often by building things we think are cool and by releasing open-source software.
+  
+  
+**Responsibilities**
+
+* Work on cross-functional projects, directly collaborating with other engineers
+* Give meaningful feedback on code reviews and technical designs
+* Ensure that the systems your team operates continue running well and can scale to meet the needs of our users
+* Build the skills to own a project from beginning to end, learning project management and technical leadership skills
+
+Who you are
+  
+  
+We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.
+  
+  
+**Minimum Requirements**
+
+* A Bachelor’s or Master’s degree in computer science or a directly related field, obtained by summer 2026, or equivalent work experience
+* Some experience and familiarity with programming, either through side projects or classwork. We work mostly in Java, Ruby, JavaScript, Scala, and Go. We believe new programming languages can be learned if the fundamentals and general knowledge are present
+* Experience from either previous internships or working collaboratively on multi-person coding projects (in a university or professional setting)
+* Ability to learn unfamiliar systems and form an understanding of those systems, through independent research and working with a mentor and subject matter experts
+
+**Preferred Qualifications**
+
+* One or more areas of specialized knowledge balanced with general skills and knowledge, such as knowing more frontend technologies and, at a high level, how a service handles an HTTP request
+* Experience in code review practices, and an understanding of how to safely update production systems
+* Familiarity with navigating and managing work in large code bases
+
+In-office expectations
+  
+  
+Office-assigned Stripes in most of our locations are currently expected to spend at least 50% of the time in a given month in their local office or with users. This expectation may vary depending on role, team and location. For example, Stripes in our Bucharest, Romania site have an 80% in-office expectation, and those in Stripe Delivery Center roles in Mexico City, Mexico and Bengaluru, India work 100% from the office. Also, some teams have greater in-office attendance requirements, to appropriately support our users and workflows, which the hiring manager will discuss. This approach helps strike a balance between bringing people together for in-person collaboration and learning from each other, while supporting flexibility when possible.
+  
+  
+Pay and benefits
+  
+  
+The annual US base salary range for this role is $122,100 - $134,400. For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. This salary range may be inclusive of several career levels at Stripe and will be narrowed during the interview process based on a number of factors, including the candidate’s experience, qualifications, and location. Applicants interested in this role and who are not located in the US may request the annual salary range for their location during the interview process.
+  
+  
+Additional benefits for this role may include: equity, company bonus or sales commissions/bonuses; 401(k) plan; medical, dental, and vision benefits; and wellness stipends.","Software Development, Financial Services, and Technology, Information and Internet","https://www.linkedin.com/company/stripe","https://media.licdn.com/dms/image/v2/D560BAQE2ZfJyfn-VCg/company-logo_100_100/B56ZlyKwpUKIAQ-/0/1758557047806/stripe_logo?e=2147483647&v=beta&t=fRMcaMGPJNFUMq_l1f2zzyX4PaK3yg-MRicyUuY3qSI","","","","","","","","","","",""
+"li-4305132751","linkedin","https://www.linkedin.com/jobs/view/4305132751","","Software Engineer, Systems and Infrastructure","LinkedIn","Mountain View, CA","","fulltime","description","yearly",114000.0,189000.0,"USD",False,"mid-senior level","Engineering","","accommodations@linkedin.com","**Company Description**
+LinkedIn is the worlds largest professional network, built to create economic opportunity for every member of the global workforce. Our products help people make powerful connections, discover exciting opportunities, build necessary skills, and gain valuable insights every day. Were also committed to providing transformational opportunities for our own employees by investing in their growth. We aspire to create a culture thats built on trust, care, inclusion, and fun where everyone can succeed.
+  
+  
+**Job Description**
+This role can be based in Mountain View, CA, San Francisco, CA, or Bellevue, WA.
+  
+  
+At LinkedIn, our approach to flexible work is centered on trust and optimized for culture, connection, clarity, and the evolving needs of our business. The work location of this role is hybrid, meaning it will be performed both from home and from a LinkedIn office on select days, as determined by the business needs of the team.
+  
+  
+As part of our world-class software engineering team, you will be charged with building the next-generation infrastructure and platforms for LinkedIn, including but not limited to: an application and service delivery platform, compute platform, massively scalable data storage and replication systems, cutting-edge search platform, best-in-class AI platform, experimentation platform, privacy and compliance platform etc. You will work and learn among the best, putting to use your passion for distributed technologies and algorithms, API design and systems-design, and your passion for writing code that performs at an extreme scale. LinkedIn has already pioneered well-known open-source infrastructure projects like Apache Kafka, Pinot, Azkaban, Samza, Venice, Datahub, Feather, etc. We also work with industry standard open source infrastructure products like Kubernetes, GRPC and GraphQL - come join our infrastructure teams and share the knowledge with a broader community while making a real impact within our company.
+  
+  
+**Responsibilities**
+
+* You will design, implement, and optimize the performance of large-scale distributed systems with security and compliance in mind.
+* You will participate in design and code reviews to maintain our high development Standards.
+* You will partner with peers, leads and partners to define, scope, prioritize, and build impactful features at a high velocity.
+
+**Qualifications**
+Basic Qualifications
+  
+  
+
+* BA/BS Degree in Computer Science or related technical discipline, or related practical experience
+* 1+ years of industry experience in software design, development, and algorithm related solutions
+* Experience programming in Object-oriented languages such as Java, C++, Python, Go, C#, Rust and/or Functional languages such as Scala
+
+**Preferred Qualifications**
+
+* 2+ years of relevant work experience - MS or PhD in Computer Science or related technical discipline
+* Experience designing building and triaging complex, large scale distributed systems
+* Experience with industry, opensource, and/or academic research in technologies such as Hadoop, Spark, Kubernetes, Feather, GraphQL, GRPC, Apache Kafka, Pinot, Samza or Venice
+
+Suggested Skills
+  
+  
+
+* Distributed systems
+* Backend Systems Infrastructure
+* Java/Golang/Rust/Python
+
+You will Benefit from our Culture
+  
+  
+We strongly believe in the well-being of our employees and their families. That is why we offer generous health and wellness programs and time away for employees of all levels. LinkedIn is committed to fair and equitable compensation practices.
+  
+  
+The pay range for this role is $114,000 - $189,000. Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to skill set, depth of experience, certifications, and specific work location. This may be different in other locations due to differences in the cost of labor.
+  
+  
+The total compensation package for this position may also include annual performance bonus, stock, benefits and/or other applicable incentive compensation plans. For more information, visit https://careers.linkedin.com/benefits.
+  
+  
+**Additional Information**
+**Equal Opportunity Statement**
+We seek candidates with a wide range of perspectives and backgrounds and we are proud to be an equal opportunity employer. LinkedIn considers qualified applicants without regard to race, color, religion, creed, gender, national origin, age, disability, veteran status, marital status, pregnancy, sex, gender expression or identity, sexual orientation, citizenship, or any other legally protected class.
+  
+  
+LinkedIn is committed to offering an inclusive and accessible experience for all job seekers, including individuals with disabilities. Our goal is to foster an inclusive and accessible workplace where everyone has the opportunity to be successful.
+  
+  
+If you need a reasonable accommodation to search for a job opening, apply for a position, or participate in the interview process, connect with us at accommodations@linkedin.com and describe the specific accommodation requested for a disability-related limitation.
+  
+  
+Reasonable accommodations are modifications or adjustments to the application or hiring process that would enable you to fully participate in that process. Examples of reasonable accommodations include but are not limited to:
+  
+  
+
+* Documents in alternate formats or read aloud to you
+* Having interviews in an accessible location
+* Being accompanied by a service dog
+* Having a sign language interpreter present for the interview
+
+A request for an accommodation will be responded to within three business days. However, non-disability related requests, such as following up on an application, will not receive a response.
+  
+  
+LinkedIn will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by LinkedIn, or (c) consistent with LinkedIn's legal duty to furnish information.
+  
+  
+**San Francisco Fair Chance Ordinance**
+Pursuant to the San Francisco Fair Chance Ordinance, LinkedIn will consider for employment qualified applicants with arrest and conviction records.
+  
+  
+**Pay Transparency Policy Statement**
+As a federal contractor, LinkedIn follows the Pay Transparency and non-discrimination provisions described at this link: https://lnkd.in/paytransparency.
+  
+  
+**Global Data Privacy Notice for Job Candidates**
+Please follow this link to access the document that provides transparency around the way in which LinkedIn handles personal data of employees and job applicants: https://legal.linkedin.com/candidate-portal.","Technology, Information and Internet","https://www.linkedin.com/company/linkedin","https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_100_100/company-logo_100_100/0/1638831590218/linkedin_logo?e=2147483647&v=beta&t=_PvUQac1LcQjfzQ33gtxFqjvIxBbtsM9ZqIxLs5QcFI","","","","","","","","","","",""
+"li-4314862302","linkedin","https://www.linkedin.com/jobs/view/4314862302","","Software Engineer - Compass (University Grad, Fall 2025 Start)","Dagster Labs","San Francisco, CA","","fulltime","description","yearly",145000.0,170000.0,"USD",False,"internship","Engineering and Information Technology","","","**About us**
+At
+**Dagster Labs**
+, our mission is simple but ambitious:
+**to empower every organization to build a productive, scalable data platform.**
+We're the brains behind
+**Dagster**
+, the open-source tool developers love,
+**Dagster+**
+, our managed cloud, and
+**Compass**
+—our first AI product, which brings exploratory data analysis into Slack with governed context. From scrappy startups to global enterprises, thousands of teams trust us to power the data behind their analytics, machine learning, and AI breakthroughs.
+  
+  
+We believe the AI era runs on reliable, high-quality data. That's why we make data platforms easier to test, easier to understand, and actually enjoyable to use. Dagster is quickly becoming the backbone of how the world builds intelligent systems.
+  
+  
+We're a small, well-funded team with big energy and a track record of shipping software people rave about. We aim high and work as a team, holding ourselves to the highest standards and trusting each other to deliver. We care about how we work together: no egos, no drama, just a lot of curiosity and a drive to make something meaningful.
+  
+  
+If you want to help shape the
+**future of data and AI**
+and have fun doing it, come build with us.
+  
+  
+**About the role**
+Are you a driven software engineer who thrives at the intersection of product development, customer success, and user adoption? Join the Dagster Labs engineering team, where you'll contribute to building and enhancing the Dagster platform—empowering organizations to create scalable and productive data platforms.
+  
+  
+We're hiring
+**Product Engineers**
+to
+**accelerate Compass adoption and impact**
+. You will shape the product by turning ambiguous needs into crisp, Slack-native workflows; ship user-facing features that deliver answers in minutes with governed, learning context; work across the stack from product UX to backend, data integrations, and infrastructure, and iterate closely with users and industry-leading partners to turn signal into outcomes.
+  
+  
+This is a full-time, competitively paid position with benefits, based out of our San Francisco office. You'll be part of a highly collaborative, in-person team that works closely together to design, build, and ship high-impact features. Our office provides everything you need to be productive and comfortable, with dedicated space for heads-down focus, whiteboarding, and spontaneous collaboration. While this role is primarily onsite, we support a flexible weekly schedule.
+  
+  
+**Responsibilities**
+
+* Write clean, reliable backend code (in Python) and frontend code (in Typescript/React), contributing across the full stack as needed
+* Prototype quickly, ship often, and collaborate closely with teammates to turn ideas into production features.
+* Improve performance, reliability, and user experience as the product evolves.
+* Build end-to-end features that integrate with AI to generate insights on big data.
+* Shape user interactions that happen through asynchronous workflows and lightweight web components.
+* Engage directly with users to gather feedback and turn insights into better experiences.
+
+**Must-have Qualifications**
+
+* Relevant degree in a Computer Science–related field OR equivalent professional software development experience
+* Familiarity with Python or a similar high-level programming language, and basic exposure to frontend development
+* Understanding of the full software development lifecycle, from planning to delivery and iteration
+* Strong written and oral communication skills
+* Ability to contribute effectively as part of a team
+* Interest in working at a fast-moving, dynamic startup environment
+
+**Nice-to-have Qualifications**
+
+* Experience with building tools using generative LLMs.
+* Experience with full-stack application development, infrastructure as code, and Docker-based deployment patterns.
+* Experience with growth-oriented engineering initiatives.
+* Experience in a high-functioning engineering organization working on large-scale distributed systems or B2B SaaS applications.
+* Passion for engaging directly with users for research and support.
+
+**You belong here**
+We are committed to building an inclusive team and an open-source community where no one feels out of place. We know that teams with diverse backgrounds state their assumptions more explicitly, think more rigorously, and build better software. Plus it's more fun and interesting to work with a wide variety of perspectives.
+  
+  
+You should apply to work at Dagster Labs if you want to work in, and help to build and strengthen, a high-performing software development environment where people of all backgrounds are welcome.
+  
+  
+**Our Stack**
+Dagster is built in
+**Python**
+and
+**TypeScript**
+, and runs seamlessly across macOS, Linux, and Windows. Our frontend is powered by
+**React**
+and
+**GraphQL**
+, delivering a modern, intuitive developer experience. We value engineers who are comfortable working across the stack and making thoughtful contributions.
+  
+  
+*The estimated cash salary for this role is $145,000-$170,000.*
+**Other resources:**
+
+* The launch of Dagster blog post
+* Launching Dagster Cloud to GA blog post
+* Introducing Compass: Data-driven decisions right in Slack
+* The Data Engineering Impedance Mismatch blogpost/presentation
+* Our latest major release - Dagster 1.10
+* Software-Defined Assets blog post, Data Council talk, and animated explainer
+* Our latest episode on the Data Engineering Podcast
+* Our philosophy on code reviews","Software Development","https://www.linkedin.com/company/dagsterlabs","https://media.licdn.com/dms/image/v2/D560BAQH7iNlXiRlcEg/company-logo_100_100/B56ZZKK2zdGsAQ-/0/1745001082396/dagsterlabs_logo?e=2147483647&v=beta&t=z7_HBt2Zx7Rk2mWSeNtCRYWqEdhNcSTz6zHBj9N4gWY","","","","","","","","","","",""
+"li-4294685788","linkedin","https://www.linkedin.com/jobs/view/4294685788","https://stripe.com/jobs/listing/software-engineer-intern-summer-and-winter/7210115?gh_src=73vnei&urlHash=jWeN","Software Engineer, Intern (Summer and Winter)","Stripe","San Francisco, CA","","internship","","","","","",False,"internship","Engineering and Information Technology","","","Who we are
+  
+  
+**About Stripe**
+Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.
+  
+  
+**About The Team**
+Our internship program will provide an opportunity to work on meaningful products that will grow the GDP of the internet. Through the internship, you will work with many systems and technologies, gain experience in systems design and testing, and have opportunities to present your work to your team and the wider org. Each intern has a dedicated intern manager, and every project is part of the team’s roadmap and will directly help Stripe’s mission.
+  
+  
+What you’ll do
+  
+  
+Every internship at Stripe centers around a real, legitimate project that our customers urgently need, touching many parts of our operations and stack. We will support you in shipping it. Yes, you will actually ship it. Some recent projects include rebuilding our statistics aggregation service, building new service discovery systems, and many user facing projects like making it easy to understand error messages on Stripe Checkout. As a Stripe intern, you'll be tackling important projects to increase global commerce, while working alongside exceptional people who insist on doing their best work. You’ll learn from people with high standards who are great at inspiring others to do more and go further. We value technical and personal growth, and see our internship program as a vehicle to foster both.
+  
+  
+**Responsibilities**
+
+* Write software that will be used in production, and has meaningful impact to Stripe
+* Give and receive technical feedback through code reviews or design discussions
+* Collaborate with other engineers and cross-functional stakeholders to proactively seek and incorporate feedback
+* Learn quickly by asking great questions, by working with your intern manager and teammates effectively, and by communicating the status of your work clearly
+
+Who you are
+  
+  
+We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.
+  
+  
+**Minimum Requirements**
+
+* A strong fundamental understanding of computer science through pursuit of a Bachelor’s or Master’s degree in computer science, math, or a related discipline
+* Some experience and familiarity with programming, either through side projects or classwork. We work mostly in Java, Ruby, JavaScript, Scala, and Go. We believe new programming languages can be learned if the fundamentals and general knowledge are present
+* Experience from previous internships or other multi-person projects, including open source contributions, that demonstrate evaluating and receiving feedback from mentors, peers, and stakeholders
+* Ability to learn unfamiliar systems and form an understanding of those systems, through independent research and working with a mentor and subject matter experts
+
+**Preferred Qualifications**
+
+* At least 2 years of university education, or equivalent work experience
+* One or more areas of specialized knowledge balanced with general skills and knowledge, such as knowing more frontend technologies and, at a high level, how a service handles an HTTP request
+* Understanding and some experience writing high quality pull requests, with good test coverage, and working knowledge to complete projects with minimal defects
+* Familiarity with navigating and managing your work in new code bases, with multiple languages
+* Ability to write clearly to explain your work to stakeholders, team members, and other Stripes
+
+In-office expectations
+  
+  
+Office-assigned Stripes in most of our locations are currently expected to spend at least 50% of the time in a given month in their local office or with users. This expectation may vary depending on role, team and location. For example, Stripes in our Bucharest, Romania site have an 80% in-office expectation, and those in Stripe Delivery Center roles in Mexico City, Mexico and Bengaluru, India work 100% from the office. Also, some teams have greater in-office attendance requirements, to appropriately support our users and workflows, which the hiring manager will discuss. This approach helps strike a balance between bringing people together for in-person collaboration and learning from each other, while supporting flexibility when possible.
+  
+  
+Pay and benefits
+  
+  
+The annual US base salary range for this role is $123,500 - $123,500. For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. This salary range may be inclusive of several career levels at Stripe and will be narrowed during the interview process based on a number of factors, including the candidate’s experience, qualifications, and location. Applicants interested in this role and who are not located in the US may request the annual salary range for their location during the interview process.
+  
+  
+Additional benefits for this role may include: equity, company bonus or sales commissions/bonuses; 401(k) plan; medical, dental, and vision benefits; and wellness stipends.","Software Development, Financial Services, and Technology, Information and Internet","https://www.linkedin.com/company/stripe","https://media.licdn.com/dms/image/v2/D560BAQE2ZfJyfn-VCg/company-logo_100_100/B56ZlyKwpUKIAQ-/0/1758557047806/stripe_logo?e=2147483647&v=beta&t=fRMcaMGPJNFUMq_l1f2zzyX4PaK3yg-MRicyUuY3qSI","","","","","","","","","","",""
+"li-4312249192","linkedin","https://www.linkedin.com/jobs/view/4312249192","","Full Stack Engineer, Post Training","OpenAI","San Francisco, CA","","fulltime","","","","","",False,"entry level","Engineering and Information Technology","","","**About The Team**
+Post-Training is responsible for training the models to be deployed into ChatGPT, the API, and future products. The team partners closely with research and product teams across the company, and conducts research as a final step to prepare for real world deployment to millions of users, ensuring that our models are safe, efficient, and reliable.
+  
+  
+**About The Role**
+We are looking for a self-starter full stack engineer who can help us rapidly prototype and develop internal products or tools used by researchers, such as visualization for our evaluation of models. You should be comfortable being truly full stack, such as building front-end from scratch and debugging backend and data pipelines. Ideal candidates are comfortable being scrappy and working independently at fast speeds.
+  
+  
+This role is based in San Francisco, CA. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.
+  
+  
+**In This Role, You Will**
+
+* Rapidly prototype and build tooling or visualization for researchers.
+* Collaborate with research teams to build full stack tooling.
+* Design, implement, test, and debug code across our research stack.
+
+**You Might Thrive In This Role If You**
+
+* Have experience building backend infrastructure that is easy to maintain.
+* Have experience building products that end users interface with.
+* Have experience experience shipping things quickly with competing priorities or deadlines.
+* Proficiency with JavaScript, React, and other web technologies.
+* Proficiency with some backend language (we use Python).
+* Have mastered multiple programming languages and feel comfortable spinning up new services from scratch.
+* Are a team player, willing to do a variety of tasks that move the team forward.
+
+**About OpenAI**
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
+  
+  
+We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
+  
+  
+For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
+  
+  
+Qualified applicants with arrest or conviction records will be considered for employment in accordance with applicable law, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
+  
+  
+To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
+  
+  
+We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
+  
+  
+OpenAI Global Applicant Privacy Policy
+  
+  
+At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.","Research Services","https://www.linkedin.com/company/openai","https://media.licdn.com/dms/image/v2/D560BAQHpzXbqSyR74A/company-logo_100_100/B56ZT8EYB8HsAQ-/0/1739395793272/openai_logo?e=2147483647&v=beta&t=UE3RX4g5jO0WzxZIir4Dit4rZrlzHfCq5pFmYGHSLTU","","","","","","","","","","",""
+"li-4302947449","linkedin","https://www.linkedin.com/jobs/view/4302947449","","Software Engineer, Frontend","OpenAI","San Francisco, CA","","fulltime","","","","","",False,"mid-senior level","Engineering and Information Technology","","","**About The Team**
+OpenAI’s Applications Engineering organization builds and operates the products that bring our cutting-edge research to millions of users and developers worldwide. We power products such as ChatGPT, the OpenAI API, and emerging AI-native applications. Our teams span product engineering, infrastructure, and safety, working together to ensure that OpenAI’s technology is delivered with reliability, security, and a world-class user experience.
+  
+  
+**About The Role**
+We’re looking for frontend engineers to craft the user interfaces that make advanced AI accessible and intuitive. You’ll partner with design, product, and research teams to build responsive, performant, and secure web applications that bring OpenAI’s models to life.
+  
+  
+**In This Role, You Will**
+
+* Build and maintain scalable web applications using modern JavaScript/TypeScript, React, and related technologies.
+* Create reusable UI components and front-end infrastructure to accelerate product development.
+* Optimize client performance and ensure accessibility across browsers and devices.
+* Work closely with designers to implement intuitive, user-friendly interfaces.
+* Contribute to end-to-end product planning and decision-making.
+
+**You Might Thrive In This Role If You**
+
+* Have up to 6 years of professional experience building production web applications.
+* Are fluent in TypeScript/JavaScript, React, and modern web tooling.
+* Care deeply about design fidelity, performance, and accessibility.
+* Enjoy iterating quickly to deliver polished, user-focused features.
+
+**About OpenAI**
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
+  
+  
+We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
+  
+  
+For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
+  
+  
+Qualified applicants with arrest or conviction records will be considered for employment in accordance with applicable law, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
+  
+  
+To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
+  
+  
+We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
+  
+  
+OpenAI Global Applicant Privacy Policy
+  
+  
+At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.","Research Services","https://www.linkedin.com/company/openai","https://media.licdn.com/dms/image/v2/D560BAQHpzXbqSyR74A/company-logo_100_100/B56ZT8EYB8HsAQ-/0/1739395793272/openai_logo?e=2147483647&v=beta&t=UE3RX4g5jO0WzxZIir4Dit4rZrlzHfCq5pFmYGHSLTU","","","","","","","","","","",""
+"li-4314851900","linkedin","https://www.linkedin.com/jobs/view/4314851900","https://grnh.se/v0pobfwa3us&urlHash=De4p","Software Engineer - Compass","Dagster Labs","San Francisco, CA","","fulltime","description","yearly",165000.0,210000.0,"USD",True,"mid-senior level","Engineering and Information Technology","","","**About us**
+At
+**Dagster Labs**
+, our mission is simple but ambitious:
+**to empower every organization to build a productive, scalable data platform.**
+We're the brains behind
+**Dagster**
+, the open-source tool developers love,
+**Dagster+**
+, our managed cloud, and
+**Compass**
+—our first AI product, which brings exploratory data analysis into Slack with governed context. From scrappy startups to global enterprises, thousands of teams trust us to power the data behind their analytics, machine learning, and AI breakthroughs.
+  
+  
+We believe the AI era runs on reliable, high-quality data. That's why we make data platforms easier to test, easier to understand, and actually enjoyable to use. Dagster is quickly becoming the backbone of how the world builds intelligent systems.
+  
+  
+We're a small, well-funded team with big energy and a track record of shipping software people rave about. We aim high and work as a team, holding ourselves to the highest standards and trusting each other to deliver. We care about how we work together: no egos, no drama, just a lot of curiosity and a drive to make something meaningful.
+  
+  
+If you want to help shape the
+**future of data and AI**
+and have fun doing it, come build with us.
+  
+  
+**About the role**
+Are you a driven software engineer who thrives at the intersection of product development, customer success, and user adoption? Join the Dagster Labs engineering team, where you'll contribute to building and enhancing the Dagster platform—empowering organizations to create scalable and productive data platforms.
+  
+  
+We're hiring
+**Product Engineers**
+to
+**accelerate Compass adoption and impact**
+. You will shape the product by turning ambiguous needs into crisp, Slack-native workflows; ship user-facing features that deliver answers in minutes with governed, learning context; work across the stack from product UX to backend, data integrations, and infrastructure, and iterate closely with users and industry-leading partners to turn signal into outcomes.
+  
+  
+This is a full-time position offering competitive salary, equity, and benefits. We are a distributed team, and this role is remote within the United States; we have optional in-person offices in San Francisco, New York, and Minneapolis. We're open to hiring fully remote candidates who are currently authorized to work within the United States. We offer flexible remote work options so you can choose the environment that makes you most productive - whether that's your home or a coworking space. Dagster Labs fosters a collaborative, remote-first culture, ensuring you have all the tools and support needed to thrive, no matter where you are.
+  
+  
+**Responsibilities**
+
+* Write clean, reliable backend code (in Python) and frontend code (in Typescript/React), contributing across the full stack as needed
+* Prototype quickly, ship often, and collaborate closely with teammates to turn ideas into production features.
+* Improve performance, reliability, and user experience as the product evolves.
+* Build end-to-end features that integrate with AI to generate insights on big data.
+* Shape user interactions that happen through asynchronous workflows and lightweight web components.
+* Engage directly with users to gather feedback and turn insights into better experiences.
+
+**Must-have Qualifications**
+
+* 3+ years of relevant software development experience
+* Proficiency in Python or a similar high-level programming language, and working familiarity with frontend development.
+* Expertise across the full software development lifecycle, from planning to delivery and iteration
+* Strong written and oral communication skills
+* Proven effectiveness at contributing to and executing as part of a team
+* Interest in working at a fast-moving, dynamic startup environment
+
+**Nice-to-have Qualifications**
+
+* Experience with building tools using generative LLMs.
+* Experience with full-stack application development, infrastructure as code, and Docker-based deployment patterns.
+* Experience with growth-oriented engineering initiatives.
+* Experience in a high-functioning engineering organization working on large-scale distributed systems or B2B SaaS applications.
+* Passion for engaging directly with users for research and support.
+
+**You belong here**
+We are committed to building an inclusive team and an open-source community where no one feels out of place. We know that teams with diverse backgrounds state their assumptions more explicitly, think more rigorously, and build better software. Plus it's more fun and interesting to work with a wide variety of perspectives.
+  
+  
+You should apply to work at Dagster Labs if you want to work in, and help to build and strengthen, a high-performing software development environment where people of all backgrounds are welcome.
+  
+  
+**Our Stack**
+Dagster is built in
+**Python**
+and
+**TypeScript**
+, and runs seamlessly across macOS, Linux, and Windows. Our frontend is powered by
+**React**
+and
+**GraphQL**
+, delivering a modern, intuitive developer experience. We value engineers who are comfortable working across the stack and making thoughtful contributions.
+  
+  
+*The estimated cash salary for this role is $165,000-$210,000.*
+**Other resources:**
+
+* The launch of Dagster blog post
+* Launching Dagster Cloud to GA blog post
+* Introducing Compass: Data-driven decisions right in Slack
+* The Data Engineering Impedance Mismatch blogpost/presentation
+* Our latest major release - Dagster 1.10
+* Software-Defined Assets blog post, Data Council talk, and animated explainer
+* Our latest episode on the Data Engineering Podcast
+* Our philosophy on code reviews","Software Development","https://www.linkedin.com/company/dagsterlabs","https://media.licdn.com/dms/image/v2/D560BAQH7iNlXiRlcEg/company-logo_100_100/B56ZZKK2zdGsAQ-/0/1745001082396/dagsterlabs_logo?e=2147483647&v=beta&t=z7_HBt2Zx7Rk2mWSeNtCRYWqEdhNcSTz6zHBj9N4gWY","","","","","","","","","","",""
+"li-4098165303","linkedin","https://www.linkedin.com/jobs/view/4098165303","","Software Engineer, Backend (All Levels)","Zip","San Francisco, CA","","fulltime","description","yearly",160000.0,240000.0,"USD",False,"mid-senior level","Engineering and Information Technology","","","The simple task of buying software, services, or tools at work has become hopelessly complicated at even the most innovative companies in the world. Today, enterprises spend $120T+ per year globally (>30 times larger than annual consumer e-commerce spend) and rely on vendors more than ever before to run their businesses.
+  
+  
+Our cofounders started Zip in 2020 to address this seemingly intractable problem with a purpose-built procurement platform that provides a simple, consumer-grade user experience. Within the last 4 years, Zip has created a new category and developed the leading solution in this $50B+ TAM space. Today, the world’s leading companies like OpenAI, Snowflake, Anthropic, Coinbase, and Prudential rely on Zip to manage billions of dollars in spend.
+  
+  
+We have a world-class team coming from category-defining companies like Airbnb, Meta, Stripe, Salesforce, Apple, and Google. With a $2.2 billion valuation and $370 million in funding from Y Combinator, Tiger Global, BOND, DST Global, and CRV, we’re focused on developing cutting-edge technology, expanding into new global markets, and—above all–driving incredible value for our customers. Join us!
+  
+  
+**Your Role**
+As a Software Engineer, you will be responsible for building Zip’s core products and architecture. We have a wide product surface area, covering request management, no-code workflow builders, customer-facing reporting dashboards, connections to ticketing systems, integrations with financial systems, B2B payment processing, and more. You will ship features that will be immediately used by our users and will work with a tight-knit team that values open communication and cross-functional collaboration. We move quickly to solve a wide range of complex technical and product challenges. While we are an experienced team that can provide guidance and mentorship, we value engineers who can autonomously scope and solve difficult technical challenges.
+  
+  
+**You Will**
+
+* Design and build highly reliable and resilient products and features.
+* Work closely with cross-functional product and customer-facing teams to understand requirements and ship thoughtful solutions.
+* Write high-quality, extensible, and maintainable code.
+* Design and build scalable frontend applications and components.
+* Design and build APIs to drive existing and new features for a web-based application.
+
+**Qualifications**
+
+* We are hiring software engineers across all levels. Most of our open roles are targeting individuals with at least 5 years experience if past work is highly relevant
+* BS or higher, in Computer Science or related technical field involving coding (e.g. physics or math)
+* Experience with web application and API development in production environments. At Zip, our stack includes Python, Javascript, React, and GraphQL.
+* Experience with industry-standard build, test, and deploy tools. At Zip, our stack includes Kubernetes, Spinnaker, Jenkins, Kibana, Prometheus, and Grafana.
+* Ability and interest to quickly learn new frameworks, architecture patterns, and programming languages as needed
+* Experience working at a small company with diverse responsibilities is a bonus, but not required.
+* Experience working with API connections with external systems like Jira, ServiceNow, Slack, etc is a bonus, but not required.
+
+The salary range for this role is $160,000 - $240,000. The salary for this position is determined based on a variety of job-related factors that may include location, relevant experience, education, or particular skills and expertise.
+  
+  
+**Perks & Benefits**
+At Zip, we’re committed to providing our employees with everything they need to do their best work.
+  
+  
+
+* 📈 Start-up equity
+* 🦷 Full health, vision & dental coverage
+* 🍽️ Catered lunches & dinners for SF employees
+* 🚍 Commuter benefit
+* 🚠 Team building events & happy hours
+* 🌴 Flexible PTO
+* 💻 Apple equipment plus home office budget
+* 💸 401k plan
+
+*We're looking to hire Zipsters and that means hiring people who take ownership, communicate openly, have an underdog mindset, and are excited to increase the pace of innovation for every business in the world. We encourage all candidates to apply even if your experience doesn't exactly match up to our job description. We are committed to building a diverse and inclusive workspace where everyone (regardless of age, religion, ethnicity, gender, sexual orientation, and more) feels like they belong. We look forward to hearing from you!*","Software Development","https://www.linkedin.com/company/theziphq","https://media.licdn.com/dms/image/v2/D560BAQE06hKRt1Z_1A/company-logo_100_100/B56Zfl1YOMHoAQ-/0/1751907665148/theziphq_logo?e=2147483647&v=beta&t=aY_k9ksXCWkgxlk7Zs8i1q7ipQEPHlXgWJO6JPMQwMw","","","","","","","","","","",""
+"li-4272076419","linkedin","https://www.linkedin.com/jobs/view/4272076419","","Full Stack Developer","Hyphen Connect","","","fulltime","","","","","",False,"associate","Engineering and Information Technology","","","We are hiring for one of our ecosystem projects - a pioneering tech company developing a groundbreaking cross-platform robot operating system infused with AI, whose mission is to create robots that learn rapidly, are easy to train, and excel at interacting dynamically with both their environment and humans. Building vision-language-action models (VLAMs) and integrating them with other AI technologies to enable robots to understand and interact with the physical world.
+  
+  
+We are looking for an experienced Full Stack Developer to join a dynamic team. In this role, you will be responsible for developing and maintaining advanced full-stack applications that leverage AI and machine learning models. You will create scalable back-end systems for data ingestion and model deployment while designing intuitive front-end interfaces that enhance user experience.
+  
+  
+**Job Description**
+
+* Develop and maintain full-stack applications that integrate AI/ML models.
+* Create scalable back-end systems for data ingestion, model deployment, and API integration.
+* Design responsive and user-friendly front-end interfaces to provide AI-driven functionalities.
+* Optimize the performance and scalability of AI applications in production.
+* Collaborate with cross-functional teams to ensure development aligns with business and technical objectives.
+
+**Requirements**
+
+* Proficiency in front-end frameworks such as React and React Native, with strong expertise in modern UI/UX design principles.
+* Expertise in back-end development using frameworks like Flask, FastAPI, Node.js, Golang, Python, or TypeScript, with experience in API development and integration.
+* Strong knowledge of AI/ML model integration, including tools like TensorFlow.js and REST/GraphQL API integration with AI services.
+* Experience with databases (both SQL and NoSQL) and scalable cloud infrastructures, with a foundational understanding of AWS services.
+* Familiarity with MLOps practices and deploying AI models in production environments.
+* Experience or interest in working with AI technologies is a strong plus.
+* Ability to balance frontend and backend development skills to build and maintain web and mobile applications that further our mission.","Staffing and Recruiting","https://www.linkedin.com/company/hyphen-connect","https://media.licdn.com/dms/image/v2/D560BAQGkEqO8eFR8LA/company-logo_100_100/B56ZdERklrGQAQ-/0/1749197147409/hyphen_connect_logo?e=2147483647&v=beta&t=tlEz1uO505dvIXZ5OIHxVbPy8J3j0RMgnmfirqkYIFw","","","","","","","","","","",""
+"li-4302934698","linkedin","https://www.linkedin.com/jobs/view/4302934698","https://jobs.ashbyhq.com/openai/5b066a66-5a8b-4944-8fd0-c68c5c698d90?utm_source=8lvZy0eqYJ&urlHash=fyF-","Software Engineer, Full-Stack","OpenAI","San Francisco, CA","","fulltime","","","","","",False,"mid-senior level","Engineering and Information Technology","","","**About The Team**
+OpenAI’s Applications Engineering organization builds and operates the products that bring our cutting-edge research to millions of users and developers worldwide. We power products such as ChatGPT, the OpenAI API, and emerging AI-native applications. Our teams span product engineering, infrastructure, and safety, working together to ensure that OpenAI’s technology is delivered with reliability, security, and a world-class user experience.
+  
+  
+**About The Role**
+We’re seeking full-stack engineers to own features end-to-end—from backend services to polished user interfaces. You’ll build the systems, APIs, and client experiences that bring OpenAI’s models to life for consumers and developers, combining strong engineering fundamentals with product sensibility.
+  
+  
+**In This Role, You Will**
+
+* Design, build, and operate scalable backend services and web interfaces for products like ChatGPT and the OpenAI API.
+* Implement user-facing features using React/TypeScript while maintaining robust server-side logic in languages such as Python or Go.
+* Collaborate with design and product teams to translate AI capabilities into intuitive experiences.
+* Optimize applications for speed, scalability, and security.
+* Participate in on-call rotations to ensure high availability and performance.
+
+**You Might Thrive In This Role If You**
+
+* Have up to 6 years of full-stack engineering experience delivering production products.
+* Are comfortable working across the stack with technologies such as React, TypeScript, Python, Go, and modern cloud infrastructure.
+* Enjoy owning projects from concept through deployment and iteration.
+* Care about building seamless, reliable experiences for end users.
+
+**About OpenAI**
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
+  
+  
+We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
+  
+  
+For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
+  
+  
+Qualified applicants with arrest or conviction records will be considered for employment in accordance with applicable law, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
+  
+  
+To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
+  
+  
+We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
+  
+  
+OpenAI Global Applicant Privacy Policy
+  
+  
+At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.","Research Services","https://www.linkedin.com/company/openai","https://media.licdn.com/dms/image/v2/D560BAQHpzXbqSyR74A/company-logo_100_100/B56ZT8EYB8HsAQ-/0/1739395793272/openai_logo?e=2147483647&v=beta&t=UE3RX4g5jO0WzxZIir4Dit4rZrlzHfCq5pFmYGHSLTU","","","","","","","","","","",""
+"li-4258382945","linkedin","https://www.linkedin.com/jobs/view/4258382945","","Software Engineer, Backend","Glean","","","fulltime","description","yearly",140000.0,265000.0,"USD",False,"mid-senior level","Engineering and Information Technology","","","**About Glean**
+Founded in 2019, Glean is an innovative AI-powered knowledge management platform designed to help organizations quickly find, organize, and share information across their teams. By integrating seamlessly with tools like Google Drive, Slack, and Microsoft Teams, Glean ensures employees can access the right knowledge at the right time, boosting productivity and collaboration. The company’s cutting-edge AI technology simplifies knowledge discovery, making it faster and more efficient for teams to leverage their collective intelligence.
+  
+  
+Glean was born from Founder & CEO Arvind Jain’s deep understanding of the challenges employees face in finding and understanding information at work. Seeing firsthand how fragmented knowledge and sprawling SaaS tools made it difficult to stay productive, he set out to build a better way - an AI-powered enterprise search platform that helps people quickly and intuitively access the information they need. Since then, Glean has evolved into the leading Work AI platform, combining enterprise-grade search, an AI assistant, and powerful application- and agent-building capabilities to fundamentally redefine how employees work.
+  
+  
+**About The Role**
+Glean is looking for Backend/Infrastructure engineers to build a highly performant, scalable, secure, permissions-aware system that makes all the relevant enterprise knowledge readily available to employees in all contexts of their work. The role provides ample opportunities to work on various aspects of building a modern cloud-native application stack using the latest best practices - examples of some technical challenges you can work on are building a scalable, reliable distributed system and underlying storage, a unified application framework and data model that makes it easy to index diverse sources of information, end-to-end aspects of security - application layer, platform layer as well as IT security, laser focus on making the experience feel instant, while at the same time balancing the system cost implications, and tooling for comprehensive monitoring and deployment of the system in multiple cloud environments.
+  
+  
+**You Will**
+
+* Own impactful infrastructure problems from inception and architecture to production launch
+* Write well thought out design documents and robust, high-quality and well-tested code
+* Work collaboratively with a strong team to identify the most impactful projects we should be prioritizing in our roadmap
+* Mentor more junior engineers or learn from battle tested ones
+
+**You Are**
+
+* 3+ years of experience
+* BA/BS in computer science, or related degree
+* Experience working on infrastructure for distributed systems or cloud-native applications
+
+**Key Knowledge And Skills**
+
+* Thrive in a customer-focused, tight-nit and cross-functional environment - being a team player and willing to take on whatever is most impactful for the company is a must
+* A proactive and positive attitude to lead, learn, troubleshoot and take ownership of both small tasks and large features
+* Strong coding skills (for example in Go/Python/Java/C++ etc) with an emphasis on designing for reliability and scale, and writing well-tested components
+* Familiarity with cloud native development practices in GCP/AWS/Azure is a plus
+
+**Location:**
+
+* This role is hybrid (3-4 days a week in one of our SF Bay Area offices)
+
+**Compensation & Benefits**
+The standard base salary range for this position is $140,000 - $265,000 annually. Compensation offered will be determined by factors such as location, level, job-related knowledge, skills, and experience. Certain roles may be eligible for variable compensation, equity, and benefits.
+  
+  
+We offer a comprehensive benefits package including competitive compensation, Medical, Vision, and Dental coverage, generous time-off policy, and the opportunity to contribute to your 401k plan to support your long-term goals. When you join, you'll receive a home office improvement stipend, as well as an annual education and wellness stipends to support your growth and wellbeing. We foster a vibrant company culture through regular events, and provide healthy lunches daily to keep you fueled and focused.
+  
+  
+We are a diverse bunch of people and we want to continue to attract and retain a diverse range of people into our organization. We're committed to an inclusive and diverse company. We do not discriminate based on gender, ethnicity, sexual orientation, religion, civil or family status, age, disability, or race.","Software Development","https://www.linkedin.com/company/gleanwork","https://media.licdn.com/dms/image/v2/C560BAQH8sZuW2WzLDQ/company-logo_100_100/company-logo_100_100/0/1647448995044/gleanwork_logo?e=2147483647&v=beta&t=Aklui211WSSXBgiNgGaLdX9Flcp1jyC4v12thmMnltI","","","","","","","","","","",""
+"li-4312242296","linkedin","https://www.linkedin.com/jobs/view/4312242296","","Full Stack Software Engineer, Growth","OpenAI","San Francisco, CA","","fulltime","","","","","",False,"mid-senior level","Engineering and Information Technology","","","**About The Team**
+The ChatGPT team works across research, engineering, product, and design to bring OpenAI’s technology to the world.
+  
+  
+We seek to learn from deployment and broadly distribute the benefits of AI, while ensuring that this powerful tool is used responsibly and safely. We aim to make our innovative tools globally accessible, transcending geographic, economic, or platform barriers. Our commitment is to facilitate the use of AI to enhance lives, fostered by rigorous insights into how people use our products.
+  
+  
+**About The Role**
+We are looking for an experienced fullstack engineer to join our new ChatGPT Growth team to spearhead high-impact projects that amplify the user base of ChatGPT and Plus Subscribers. Your role will include projects such as optimizing account access, notifications, SEO, fostering value discovery, and virality. As we are in the nascent stages of growth at OpenAI, we will rely on you to discover pivotal areas where strategic bets or incremental efforts can catalyze significant impact. We value engineers who are impact-driven, autonomous, adept at discerning crucial insights from experimental results, and have a strong intuition for how to remove barriers to unlocking the magic of ChatGPT.
+  
+  
+**In This Role, You Will**
+
+* Drive long-term growth of ChatGPT through a combination of data analysis, product ideation, and experimentation to optimize product experiences.
+* Plan and deploy backend APIs necessary to power these product experiences.
+* Execute on projects by working closely with research, product, design, data science and other members of product teams to land impact on product goals.
+* Create a diverse and inclusive culture that makes all feel welcome while enabling radical candor and the challenging of group-think.
+
+**You Might Thrive In This Role If You**
+
+* Shipped features on web that optimize the user funnel, such as landing pages, product pages, purchase flows, search flows, etc.
+* Are highly analytical and have experience designing and implementing A/B tests, with a scientific approach to data-based experiments. You know exactly what and how to track business metrics and KPIs.
+* Have a voracious and intrinsic desire to learn and fill in missing skills. An equally strong talent for sharing that information clearly and concisely with others
+* Are comfortable with ambiguity and rapidly changing conditions. You view changes as an opportunity to add structure and order when necessary
+
+**About OpenAI**
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
+  
+  
+We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
+  
+  
+For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
+  
+  
+Qualified applicants with arrest or conviction records will be considered for employment in accordance with applicable law, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
+  
+  
+To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
+  
+  
+We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
+  
+  
+OpenAI Global Applicant Privacy Policy
+  
+  
+At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.","Research Services","https://www.linkedin.com/company/openai","https://media.licdn.com/dms/image/v2/D560BAQHpzXbqSyR74A/company-logo_100_100/B56ZT8EYB8HsAQ-/0/1739395793272/openai_logo?e=2147483647&v=beta&t=UE3RX4g5jO0WzxZIir4Dit4rZrlzHfCq5pFmYGHSLTU","","","","","","","","","","",""

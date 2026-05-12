@@ -1,0 +1,486 @@
+id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type,required_skills_extracted,preferred_skills_extracted,yoe_required_extracted,degree_required_extracted,salary_info_extracted,skills_list,normalized_skills
+li-4304605717,linkedin,https://www.linkedin.com/jobs/view/4304605717,,Software Engineer I,Twitch,"San Francisco, CA",2025-10-14,fulltime,description,yearly,99500.0,200000.0,USD,False,not applicable,Engineering and Information Technology,,,"**About Us**
+Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.
+  
+  
+We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process.
+  
+  
+**About The Role**
+We are seeking Software Development Engineers to join our Video Platform team. This team is responsible for building and maintaining the systems that ensure that Twitch can deliver the best possible video experience to Viewers and Creators. You will be part of a larger team of Software Developers and partner with Product Managers, Technical Program Managers and other engineering teams from across the business.
+  
+  
+You can work in San Francisco, CA or Irvine, CA.
+  
+  
+**You Will:**
+
+* Build and maintain the services that power Twitch’s video platform
+* Collaborate effectively with product managers, program managers and other engineering teams at Twitch
+* Contribute positively to Twitch’s engineering culture
+
+**You Have:**
+
+* 1+ years of experience developing software in a professional environment
+* Proficient coding skills in modern languages and frameworks
+* Proven ability with algorithms, data structures, data modeling, and schema design
+* Minimum of Bachelor’s degree in Computer Science or equivalent experience
+
+**Bonus Points**
+
+* Experience with languages/frameworks we use at Twitch: Golang, Typescript/React
+* Familiarity with video delivery concepts and systems
+* Familiarity with AWS’ Interactive Video Service
+* Familiarity with Twitch, gaming, and/or streaming on Twitch
+
+**Perks**
+
+* Medical, Dental, Vision & Disability Insurance
+* 401(k)
+* Maternity & Parental Leave
+* Flexible PTO
+* Amazon Employee Discount
+
+*Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.*
+*Pursuant to the Los Angeles Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.*
+Job ID: TW8938
+  
+  
+*Our compensation reflects the cost of labor across several US geographic markets. The base pay for this position ranges from our lowest geographic market up to our highest geographic market. Pay is based on a number of factors including market location and may vary depending on job-related knowledge, skills, and experience. Amazon is a total compensation company. Dependent on the position offered, equity, sign-on payments, and other forms of compensation may be provided as part of a total compensation package, in addition to a full range of medical, financial, and/or other benefits. This position will remain open until filled. For more information, please visit https://www.twitch.tv/jobs/en/#learn-more. Applicants should apply via our internal or external career site.*
+US Pay Per Year
+  
+  
+$99,500—$200,000 USD
+  
+  
+*Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.*
+*Twitch values your privacy. Please consult our Candidate Privacy Notice, for information about how we collect, use, and disclose personal information of our candidates.*","Technology, Information and Internet",https://www.linkedin.com/company/twitch-tv,https://media.licdn.com/dms/image/v2/D560BAQHbYCvrNGC17g/company-logo_100_100/company-logo_100_100/0/1695062101897/twitch_tv_logo?e=2147483647&v=beta&t=uqZASN7sr7mZBei_6o-tFrTEho8x-ttcnGLk4zejrSg,,,,,,,,,,,,"Proficient coding skills in modern languages and frameworks, Proven ability with algorithms, data structures, data modeling, and schema design","Experience with Golang, Experience with Typescript/React, Familiarity with video delivery concepts and systems, Familiarity with AWS’ Interactive Video Service, Familiarity with Twitch, gaming, and/or streaming on Twitch",1+ years,Bachelor's degree in Computer Science or equivalent experience,"$99,500—$200,000 USD (US Pay Per Year)","['Proficient coding skills in modern languages and frameworks', 'Proven ability with algorithms', 'data structures', 'data modeling', 'and schema design']","['ds_algos', 'golang']"
+li-4314207634,linkedin,https://www.linkedin.com/jobs/view/4314207634,https://www.ycombinator.com/companies/starsling/jobs/me10NJD-full-stack-software-engineer-new-grad?utm_source=syn_li&urlHash=fd14,Full-Stack Software Engineer (New Grad),StarSling (YC X25),"Palo Alto, CA",2025-10-14,fulltime,,,,,,False,entry level,Engineering and Information Technology,,,"We’re looking for a Full-Stack Software Engineer (New Grad) with experience building AI applications to join our team in the San Francisco Bay Area. As a new grad we don’t expect you to have much experience, but you must have at least
+**one public project on GitHub that you built**
+(not a fork). This can be a hackathon project, side project, or something you just built for fun. The most important thing is that you’ve built an app end-to-end (ideally an AI application that has been used by people). When applying, please include a link to a project you’ve built.
+  
+  
+At StarSling we're focused on making all the annoying tasks outside of your code editor fully agentic; everything from deployment to performance, incidents, and bugs. We’re building
+**Cursor for DevOps**
+(more details here).
+  
+  
+You'll be working directly with me (Daniel). Before StarSling, I was the Engineering Manager at Netflix working on
+**the most used internal tool across all of Netflix’s 3K+ engineers**
+and tens of thousands of microservices — an internal developer portal called Netflix Console. Earlier in my career I was an engineer on Facebook’s AI Camera team and helped build the mobile computer vision library that currently powers camera effects for 100M+ DAUs across IG, FB, and WhatsApp. I’m obsessed with helping every engineer be more productive.
+  
+  
+You’ll also be working directly with my co-founder Yonas. Before StarSling, Yonas was the Founder & CEO of StackShare, a developer community used by over
+**40 million developers**
+. He raised $12M as a first-time founder and did founder sales to get them to just under $1M ARR with their enterprise product before selling the company last year. He’s obsessed with creating product experiences that developers love and building community.
+  
+  
+💻 What You’ll Own
+  
+  
+
+* Event-driven backend: Architect our Node.js / Next.js / TypeScript and Supabase stack. Design schemas, event flows and ingest dev tools webhooks to power a real-time personalized engineering portal.
+* LLM Agentic Workflows: Build a system of agents — MCP, tool use, memory, retry logic, context updates, feedback mechanisms.
+* Agent Experience (AX): Create intuitive product interfaces for human-agent interactions. Explore and iterate with engineers to find the right interaction paradigm to productivity work with a digital co-pilot.
+* System Design & Technical Strategy: Work directly with me to determine the best technical path that balances moving fast and scaling to many customers using different dev tools. Determine how we integrate and support the open-source community.
+
+✅ This IS for you if
+  
+  
+
+* You’re a full-stack 0-to-1 builder who has shipped a complete application.
+* You have a genuine curiosity about agentic product experiences and are excited about understanding the impact of AI on engineering users.
+* You’re a previous founder or founding engineer. You have built something from scratch that people use or pay for.
+* You’re unusually obsessed with hard problems. Your current skills or even what you've done before is less important than your ability to go all-in and accomplish anything that you set your mind to.
+* You’re comfortable with ambiguity and adapting to dynamic priorities. You need to have good judgement to know when to let little fires burn and when to immediately jump in.
+* You have excellent communication and candor. You’ll be communicating directly with engineers and collaborating with us on key decisions.
+* You care about helping swamped engineers fight through the schlep of software development. If that's not an exciting mission for you, it will be hard to stay motivated through the inevitable highs and lows.
+* You have grit and perseverance. You should accustomed to picking between hard options and pushing through it.
+* You can work in the US long-term. You are a US citizen or green card holder that can start quickly and work with StarSling over many years.
+
+❌ This IS NOT for you if
+  
+  
+
+* You’re not based in The Bay Area (we’ll be a team of four if you join so we’ll be sitting next to each other everyday)
+* You’re not willing to work six days per week (we take Sundays off)
+* You’re not excited about using codegen tools like Cursor, Windsurf, Claude Code, etc.
+* You’re not comfortable deleting 80%-90% of the code that you write.
+* You’re not comfortable with ambiguity and rapid context-switching.
+* You don’t like candor- receiving and giving direct, honest feedback.
+* You need a well defined structure or career ladder.
+
+🌍 The Opportunity
+  
+  
+
+* Work alongside two experienced co-founders - one who built and sold a dev tools startup and one who led the engineering effort to create the same product we’re creating at scale
+* Get experience across the startup stack - you’ll be doing customer support, bug squashing, user interviews, events, and everything else along with writing code
+* Be one of the first employees of the next dev tools category leader - we’re not just building a dev tool, we’re building an engineering platform that every company in Silicon Valley will be using and paying for",Software Development,https://www.linkedin.com/company/starslingdev,https://media.licdn.com/dms/image/v2/D4E0BAQHWwVS0-E14rw/company-logo_100_100/B4EZbWl3GRGkAU-/0/1747356971671/starslingdev_logo?e=2147483647&v=beta&t=Bxp8K1kpLQVASAtYh5V2nsU2QdUbCuUMzOgdKDliH8Y,,,,,,,,,,,,"Building AI applications, Node.js, Next.js, TypeScript, Supabase, Architecting event-driven backend, Designing schemas, Designing event flows, Ingesting dev tools webhooks, Building LLM Agentic Workflows (MCP, tool use, memory, retry logic, context updates, feedback mechanisms), Creating intuitive product interfaces (Agent Experience - AX), System Design, Technical Strategy, Full-stack 0-to-1 builder who has shipped a complete application, At least one public project on GitHub","Built an AI application that has been used by people (for the GitHub project), Previous founder or founding engineer experience, Genuine curiosity about agentic product experiences and impact of AI on engineering users, Excitement about using codegen tools (Cursor, Windsurf, Claude Code, etc.)",New Grad,,,"['Building AI applications', 'Node.js', 'Next.js', 'TypeScript', 'Supabase', 'Architecting event-driven backend', 'Designing schemas', 'Designing event flows', 'Ingesting dev tools webhooks', 'Building LLM Agentic Workflows (MCP', 'tool use', 'memory', 'retry logic', 'context updates', 'feedback mechanisms)', 'Creating intuitive product interfaces (Agent Experience - AX)', 'System Design', 'Technical Strategy', 'Full-stack 0-to-1 builder who has shipped a complete application', 'At least one public project on GitHub']","['typescript', 'nodejs', 'ai', 'nextjs', 'llm', 'system_design']"
+li-4314214384,linkedin,https://www.linkedin.com/jobs/view/4314214384,,Full-Stack Software Engineer (New Grad),StarSling (YC X25),"Menlo Park, CA",2025-10-14,fulltime,,,,,,False,entry level,Engineering and Information Technology,,,"We’re looking for a Full-Stack Software Engineer (New Grad) with experience building AI applications to join our team in the San Francisco Bay Area. As a new grad we don’t expect you to have much experience, but you must have at least
+**one public project on GitHub that you built**
+(not a fork). This can be a hackathon project, side project, or something you just built for fun. The most important thing is that you’ve built an app end-to-end (ideally an AI application that has been used by people). When applying, please include a link to a project you’ve built.
+  
+  
+At StarSling we're focused on making all the annoying tasks outside of your code editor fully agentic; everything from deployment to performance, incidents, and bugs. We’re building
+**Cursor for DevOps**
+(more details here).
+  
+  
+You'll be working directly with me (Daniel). Before StarSling, I was the Engineering Manager at Netflix working on
+**the most used internal tool across all of Netflix’s 3K+ engineers**
+and tens of thousands of microservices — an internal developer portal called Netflix Console. Earlier in my career I was an engineer on Facebook’s AI Camera team and helped build the mobile computer vision library that currently powers camera effects for 100M+ DAUs across IG, FB, and WhatsApp. I’m obsessed with helping every engineer be more productive.
+  
+  
+You’ll also be working directly with my co-founder Yonas. Before StarSling, Yonas was the Founder & CEO of StackShare, a developer community used by over
+**40 million developers**
+. He raised $12M as a first-time founder and did founder sales to get them to just under $1M ARR with their enterprise product before selling the company last year. He’s obsessed with creating product experiences that developers love and building community.
+  
+  
+💻 What You’ll Own
+  
+  
+
+* Event-driven backend: Architect our Node.js / Next.js / TypeScript and Supabase stack. Design schemas, event flows and ingest dev tools webhooks to power a real-time personalized engineering portal.
+* LLM Agentic Workflows: Build a system of agents — MCP, tool use, memory, retry logic, context updates, feedback mechanisms.
+* Agent Experience (AX): Create intuitive product interfaces for human-agent interactions. Explore and iterate with engineers to find the right interaction paradigm to productivity work with a digital co-pilot.
+* System Design & Technical Strategy: Work directly with me to determine the best technical path that balances moving fast and scaling to many customers using different dev tools. Determine how we integrate and support the open-source community.
+
+✅ This IS for you if
+  
+  
+
+* You’re a full-stack 0-to-1 builder who has shipped a complete application.
+* You have a genuine curiosity about agentic product experiences and are excited about understanding the impact of AI on engineering users.
+* You’re a previous founder or founding engineer. You have built something from scratch that people use or pay for.
+* You’re unusually obsessed with hard problems. Your current skills or even what you've done before is less important than your ability to go all-in and accomplish anything that you set your mind to.
+* You’re comfortable with ambiguity and adapting to dynamic priorities. You need to have good judgement to know when to let little fires burn and when to immediately jump in.
+* You have excellent communication and candor. You’ll be communicating directly with engineers and collaborating with us on key decisions.
+* You care about helping swamped engineers fight through the schlep of software development. If that's not an exciting mission for you, it will be hard to stay motivated through the inevitable highs and lows.
+* You have grit and perseverance. You should accustomed to picking between hard options and pushing through it.
+* You can work in the US long-term. You are a US citizen or green card holder that can start quickly and work with StarSling over many years.
+
+❌ This IS NOT for you if
+  
+  
+
+* You’re not based in The Bay Area (we’ll be a team of four if you join so we’ll be sitting next to each other everyday)
+* You’re not willing to work six days per week (we take Sundays off)
+* You’re not excited about using codegen tools like Cursor, Windsurf, Claude Code, etc.
+* You’re not comfortable deleting 80%-90% of the code that you write.
+* You’re not comfortable with ambiguity and rapid context-switching.
+* You don’t like candor- receiving and giving direct, honest feedback.
+* You need a well defined structure or career ladder.
+
+🌍 The Opportunity
+  
+  
+
+* Work alongside two experienced co-founders - one who built and sold a dev tools startup and one who led the engineering effort to create the same product we’re creating at scale
+* Get experience across the startup stack - you’ll be doing customer support, bug squashing, user interviews, events, and everything else along with writing code
+* Be one of the first employees of the next dev tools category leader - we’re not just building a dev tool, we’re building an engineering platform that every company in Silicon Valley will be using and paying for",Software Development,https://www.linkedin.com/company/starslingdev,https://media.licdn.com/dms/image/v2/D4E0BAQHWwVS0-E14rw/company-logo_100_100/B4EZbWl3GRGkAU-/0/1747356971671/starslingdev_logo?e=2147483647&v=beta&t=Bxp8K1kpLQVASAtYh5V2nsU2QdUbCuUMzOgdKDliH8Y,,,,,,,,,,,,"Full-Stack development, Building AI applications, End-to-end application development (demonstrated by a public GitHub project), Node.js, Next.js, TypeScript, Supabase, Database schema design, Event flow design, Ingesting dev tools webhooks, Building LLM agent systems (MCP, tool use, memory, retry logic, context updates, feedback mechanisms), Creating intuitive product interfaces for human-agent interactions (Agent Experience/AX)","Experience with an AI application that has been used by people, Previous founder or founding engineer experience, Experience building a product from scratch that people use or pay for, Familiarity with/excitement for codegen tools (e.g., Cursor, Windsurf, Claude Code), Excellent communication, Candor, Comfort with ambiguity, Ability to adapt to dynamic priorities, Grit, Perseverance",New Grad,,,"['Full-Stack development', 'Building AI applications', 'End-to-end application development (demonstrated by a public GitHub project)', 'Node.js', 'Next.js', 'TypeScript', 'Supabase', 'Database schema design', 'Event flow design', 'Ingesting dev tools webhooks', 'Building LLM agent systems (MCP', 'tool use', 'memory', 'retry logic', 'context updates', 'feedback mechanisms)', 'Creating intuitive product interfaces for human-agent interactions (Agent Experience/AX)']","['typescript', 'nodejs', 'ai', 'nextjs', 'llm']"
+li-4314096878,linkedin,https://www.linkedin.com/jobs/view/4314096878,,Full-Stack Software Engineer (New Grad),StarSling (YC X25),"San Mateo, CA",2025-10-14,fulltime,,,,,,False,entry level,Engineering and Information Technology,,,"We’re looking for a Full-Stack Software Engineer (New Grad) with experience building AI applications to join our team in the San Francisco Bay Area. As a new grad we don’t expect you to have much experience, but you must have at least
+**one public project on GitHub that you built**
+(not a fork). This can be a hackathon project, side project, or something you just built for fun. The most important thing is that you’ve built an app end-to-end (ideally an AI application that has been used by people). When applying, please include a link to a project you’ve built.
+  
+  
+At StarSling we're focused on making all the annoying tasks outside of your code editor fully agentic; everything from deployment to performance, incidents, and bugs. We’re building
+**Cursor for DevOps**
+(more details here).
+  
+  
+You'll be working directly with me (Daniel). Before StarSling, I was the Engineering Manager at Netflix working on
+**the most used internal tool across all of Netflix’s 3K+ engineers**
+and tens of thousands of microservices — an internal developer portal called Netflix Console. Earlier in my career I was an engineer on Facebook’s AI Camera team and helped build the mobile computer vision library that currently powers camera effects for 100M+ DAUs across IG, FB, and WhatsApp. I’m obsessed with helping every engineer be more productive.
+  
+  
+You’ll also be working directly with my co-founder Yonas. Before StarSling, Yonas was the Founder & CEO of StackShare, a developer community used by over
+**40 million developers**
+. He raised $12M as a first-time founder and did founder sales to get them to just under $1M ARR with their enterprise product before selling the company last year. He’s obsessed with creating product experiences that developers love and building community.
+  
+  
+💻 What You’ll Own
+  
+  
+
+* Event-driven backend: Architect our Node.js / Next.js / TypeScript and Supabase stack. Design schemas, event flows and ingest dev tools webhooks to power a real-time personalized engineering portal.
+* LLM Agentic Workflows: Build a system of agents — MCP, tool use, memory, retry logic, context updates, feedback mechanisms.
+* Agent Experience (AX): Create intuitive product interfaces for human-agent interactions. Explore and iterate with engineers to find the right interaction paradigm to productivity work with a digital co-pilot.
+* System Design & Technical Strategy: Work directly with me to determine the best technical path that balances moving fast and scaling to many customers using different dev tools. Determine how we integrate and support the open-source community.
+
+✅ This IS for you if
+  
+  
+
+* You’re a full-stack 0-to-1 builder who has shipped a complete application.
+* You have a genuine curiosity about agentic product experiences and are excited about understanding the impact of AI on engineering users.
+* You’re a previous founder or founding engineer. You have built something from scratch that people use or pay for.
+* You’re unusually obsessed with hard problems. Your current skills or even what you've done before is less important than your ability to go all-in and accomplish anything that you set your mind to.
+* You’re comfortable with ambiguity and adapting to dynamic priorities. You need to have good judgement to know when to let little fires burn and when to immediately jump in.
+* You have excellent communication and candor. You’ll be communicating directly with engineers and collaborating with us on key decisions.
+* You care about helping swamped engineers fight through the schlep of software development. If that's not an exciting mission for you, it will be hard to stay motivated through the inevitable highs and lows.
+* You have grit and perseverance. You should accustomed to picking between hard options and pushing through it.
+* You can work in the US long-term. You are a US citizen or green card holder that can start quickly and work with StarSling over many years.
+
+❌ This IS NOT for you if
+  
+  
+
+* You’re not based in The Bay Area (we’ll be a team of four if you join so we’ll be sitting next to each other everyday)
+* You’re not willing to work six days per week (we take Sundays off)
+* You’re not excited about using codegen tools like Cursor, Windsurf, Claude Code, etc.
+* You’re not comfortable deleting 80%-90% of the code that you write.
+* You’re not comfortable with ambiguity and rapid context-switching.
+* You don’t like candor- receiving and giving direct, honest feedback.
+* You need a well defined structure or career ladder.
+
+🌍 The Opportunity
+  
+  
+
+* Work alongside two experienced co-founders - one who built and sold a dev tools startup and one who led the engineering effort to create the same product we’re creating at scale
+* Get experience across the startup stack - you’ll be doing customer support, bug squashing, user interviews, events, and everything else along with writing code
+* Be one of the first employees of the next dev tools category leader - we’re not just building a dev tool, we’re building an engineering platform that every company in Silicon Valley will be using and paying for",Software Development,https://www.linkedin.com/company/starslingdev,https://media.licdn.com/dms/image/v2/D4E0BAQHWwVS0-E14rw/company-logo_100_100/B4EZbWl3GRGkAU-/0/1747356971671/starslingdev_logo?e=2147483647&v=beta&t=Bxp8K1kpLQVASAtYh5V2nsU2QdUbCuUMzOgdKDliH8Y,,,,,,,,,,,,"Experience building AI applications, One public project on GitHub (built end-to-end), Full-stack development, Node.js, Next.js, TypeScript, Supabase, Event-driven backend architecture, Schema design, LLM agentic workflows (MCP, tool use, memory, retry logic, context updates, feedback mechanisms), System design, Building intuitive product interfaces (Agent Experience)","Public AI application project used by people, Previous founder or founding engineer experience, Excitement for codegen tools (e.g., Cursor, Windsurf, Claude Code)",New Grad,,,"['Experience building AI applications', 'One public project on GitHub (built end-to-end)', 'Full-stack development', 'Node.js', 'Next.js', 'TypeScript', 'Supabase', 'Event-driven backend architecture', 'Schema design', 'LLM agentic workflows (MCP', 'tool use', 'memory', 'retry logic', 'context updates', 'feedback mechanisms)', 'System design', 'Building intuitive product interfaces (Agent Experience)']","['typescript', 'nodejs', 'ai', 'nextjs', 'llm', 'system_design']"
+li-4311918147,linkedin,https://www.linkedin.com/jobs/view/4311918147,,Software Engineer I (entry),Jerry,"Palo Alto, CA",2025-10-14,fulltime,,,,,,False,entry level,Engineering and Information Technology,,recruiting@jerry.ai,"👋 Hi there! If you're looking to make a real-world impact fast while leveling up your skills in a high-growth startup, we might be the right place for you!
+  
+  
+**🚗 Why join Jerry?**
+We’re Jerry, and we’re building the first AI-powered AllCar™ app to completely rethink what it means to own a car. Car insurance, maintenance, repairs, financing—we’re simplifying it all into one seamless mobile experience. Our users already save over $1,000/year with us, and we’ve grown revenue 60x in the last 5 years.
+  
+  
+Now we’re scaling from 5M to 50M users, and we need sharp, curious engineers located in the SF area to help us get there.
+  
+  
+**🌟 Here’s What You’ll Get**
+✅ Impact from Day One — you’ll be writing production code within your first few weeks.
+  
+  
+✅ Backed and booming — we’ve raised $240M+ and are cash-flow positive.
+  
+  
+✅ Modern tech stack — React, Node, Python, AWS, TypeScript, and more.
+  
+  
+✅ Mentorship + learning — work with top engineers from companies like Nvidia, TikTok, and Cepton.
+  
+  
+✅ Merit-based growth — no seniority theater here. You grow fast if you deliver and learn fast.
+  
+  
+🫵
+**What you’ll be working on**
+You’ll join one of our engineering pods (core app, retention, automation) depending on your interests and skills. Every team ships regularly, works closely with product, and contributes to a mission that matters.
+  
+  
+We don’t expect you to know everything on day one, but we do expect:
+  
+  
+
+* A love for learning
+* Comfort with ambiguity
+* Hustle and curiosity
+* Pride in building high-quality, user-first software
+
+**💻 Our Stack**
+
+* Frontend: React, React Native
+* Backend: NodeJS + TypeScript
+* Infra: AWS, Go, Python, Docker, CI/CD
+* Data: Redis, Postgres, DynamoDB, Clickhouse
+* AI/ML: Python pipelines, LLM integrations, internal models
+
+You don’t need to know it all—but if some of that excites you, let’s talk.
+  
+  
+**🚀 What We’re Looking For**
+
+* Bachelor’s degree in Computer Science, Engineering, or a related field
+* Internship, co-op, or side project experience is a plus—but not required
+* Eagerness to learn, build, and grow
+
+*While we appreciate your interest and application, only applicants under consideration will be contacted.*
+*Jerry.ai is proud to be an Equal Employment Opportunity employer. We prohibit discrimination based on race, religion, color, national origin, sex, pregnancy, reproductive health decisions or related medical conditions, sexual orientation, gender identity, gender expression, age, veteran status, disability, genetic information, or other characteristics protected by applicable local, state or federal laws.*
+*Jerry.ai is committed to providing reasonable accommodations for individuals with disabilities in our job application process. If you need assistance or an accommodation due to a disability, please contact us at*
+*recruiting@jerry.ai*
+*The successful candidate’s starting pay will fall within the pay range listed on this job posting, determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Ranges are market-dependent and may be modified in the future. In addition to base salary, the compensation may include opportunities for equity grants.*
+*We offer a comprehensive benefits package to regular employees, including health, dental, and vision coverage, paid time off, paid parental leave, 401(K) plan with employer matching, and wellness benefits, among others. Equity opportunities may also be part of your total rewards package. Part-time, contract, or freelance roles may not be eligible for certain benefits.*
+**About Jerry.ai**
+Jerry.ai is America’s first and only super app to radically simplify car ownership. We are redefining how people manage owning a car, one of their most expensive and time-consuming assets.
+  
+  
+Backed by artificial intelligence and machine learning, Jerry.ai simplifies and automates owning and maintaining a car while providing personalized services for all car owners' needs. We spend every day innovating and improving our AI-powered app to provide the best possible experience for our customers. From car insurance and financing to maintenance and safety, Jerry.ai does it all.
+  
+  
+We are the #1 rated and most downloaded app in our category with a 4.7 star rating in the App Store. We have more than 5 million customers — and we’re just getting started.
+  
+  
+Jerry.ai was founded in 2017 by serial entrepreneurs and has raised more than $240 million in financing.
+  
+  
+Join our team and work with passionate, curious and egoless people who love solving real-world problems. Help us build a revolutionary product that’s disrupting a massive market.",Software Development,https://www.linkedin.com/company/jerryinc,https://media.licdn.com/dms/image/v2/C560BAQFn2QCrOCDMwg/company-logo_100_100/company-logo_100_100/0/1630648185818/jerryinc_logo?e=2147483647&v=beta&t=av36t83Kd04m6aR-OU4KCi1lrpySrASAdTcDVKhzXsY,,,,,,,,,,,,,"React, React Native, NodeJS, TypeScript, AWS, Go, Python, Docker, CI/CD, Redis, Postgres, DynamoDB, Clickhouse, Python pipelines, LLM integrations, internal models (AI/ML), Internship experience, Co-op experience, Side project experience",,"Bachelor’s degree in Computer Science, Engineering, or a related field","Starting pay will fall within the pay range listed on this job posting (not provided in this text). Determined based on job-related factors including skills, experience, qualifications, work location, and market conditions. Compensation may include opportunities for equity grants. Comprehensive benefits package includes health, dental, vision, paid time off, paid parental leave, 401(K) plan with employer matching, and wellness benefits.",[],[]
+li-4314669647,linkedin,https://www.linkedin.com/jobs/view/4314669647,,Software Engineer,Atreo.io,"San Francisco, CA",2025-10-14,fulltime,description,yearly,90000.0,130000.0,USD,False,mid-senior level,Engineering and Information Technology,,,"**Click Here to Apply**
+**Applicants must be based in the U.S. and eligible to work without visa sponsorship.**
+**Overview**
+Atreo, a revolutionary startup SaaS RTSM company, is committed to modernizing and simplifying the clinical trials process through our advanced RTSM technology. Our mission is to create the go-to RTSM platform for the pharmaceutical and biotech industries, delivering meaningful advantages and efficiencies to both clients and internal teams. We aim to build a strong foundation for clinical trial success in close partnership with our clients.
+  
+  
+Atreo is growing quickly, and we’re looking for engineers who want to use technology to improve lives. You’ll help build a modern, cloud-based RTSM platform that transforms how clinical trials are run—making complex processes simpler, faster, and more efficient so new therapies can reach patients sooner.
+  
+  
+**Responsibilities**
+
+* Design and implement new product features using modern cloud technologies
+* Build performant, maintainable code that follows industry best practices
+* Support deployed products throughout the SDLC, including production environments
+* Write thorough unit and integration tests to ensure reliability and scalability
+
+**Proficiencies**
+
+* Experienced with both front-end and back-end development
+* Strong communication skills with the ability to work effectively with both technical and non-technical stakeholders
+* Familiar with Agile methodologies and iterative development processes
+* Capable of independent problem solving and proposing efficient, high-value solutions
+* Keeps current with emerging technologies and evaluates their applicability to Atreo’s product
+
+**Technical Proficiencies**
+
+* C# REST APIs on .NET 8, ReactJS with DevExtreme and Vite
+* AWS RDS with Postgres 17, working with complex relational schemas of 500+ tables
+* EF Core with a code-first approach, optimizing LINQ queries for performant SQL
+* AWS ECS, ECR, and CloudFront for hosting and deployment
+* Git for source control, containerization, and CI/CD pipelines
+
+**Professional Requirements**
+
+* Bachelor’s degree in Computer Science or related field, or equivalent experience
+* Minimum of 3 years of professional software development experience
+* Authorized to work in the United States without sponsorship
+
+**Click Here to Apply**
+The base salary band for this position is $90,000-$130,000",Software Development,https://www.linkedin.com/company/atreo-io,https://media.licdn.com/dms/image/v2/C560BAQHBkh66MehFBQ/company-logo_100_100/company-logo_100_100/0/1645489119559/atreo_io_logo?e=2147483647&v=beta&t=6xhnI4XBKesYlaGXc-JdZuUdjmRHPssOf_41YMap6Qg,,,,,,,,,,,,"C# REST APIs on .NET 8, ReactJS with DevExtreme and Vite, AWS RDS with Postgres 17, working with complex relational schemas of 500+ tables, EF Core with a code-first approach, optimizing LINQ queries for performant SQL, AWS ECS, ECR, and CloudFront for hosting and deployment, Git for source control, containerization, CI/CD pipelines, front-end development experience, back-end development experience, Agile methodologies",,3 years,"Bachelor’s degree in Computer Science or related field, or equivalent experience","$90,000-$130,000","['C# REST APIs on .NET 8', 'ReactJS with DevExtreme and Vite', 'AWS RDS with Postgres 17', 'working with complex relational schemas of 500+ tables', 'EF Core with a code-first approach', 'optimizing LINQ queries for performant SQL', 'AWS ECS', 'ECR', 'and CloudFront for hosting and deployment', 'Git for source control', 'containerization', 'CI/CD pipelines', 'front-end development experience', 'back-end development experience', 'Agile methodologies']","['aws', 'postgresql', 'dotnet', 'ai', 'react', 'csharp', 'cicd', 'sql']"
+li-4304196359,linkedin,https://www.linkedin.com/jobs/view/4304196359,https://www.pinterestcareers.com/jobs/7210881/software-engineer-intern-2026/?source=linkedin_limited_listing&utm_source=linkedin_limited_listing&urlHash=LOP3,Software Engineer Intern 2026,Pinterest,"Palo Alto, CA",2025-10-14,internship,description,monthly,8250.0,11000.0,USD,False,mid-senior level,Engineering and Information Technology,,,"**About Pinterest**
+Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
+  
+  
+Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible.
+  
+  
+We’re looking for inquisitive, collaborative interns to join our engineering teams. Working closely with mentors and product, design, data, and back‑end engineers, you’ll learn how large‑scale systems operate and play a meaningful role in building new technologies, features, and tools. Expect real projects, supportive teammates, and plenty of opportunities to explore ideas that make a difference for our teams and Pinners.
+  
+  
+**What You’ll Do**
+
+* Demonstrate accountability and quality in your work while receiving support and guidance from your mentor, manager, and peers
+* Execute scoped technical tasks end-to-end to help build the future of Pinterest
+* Deliver code that is well-documented, tested, and operable
+* Communicate new ideas and opinions with candor as you grow both professionally and personally through learning and development opportunities
+* Collaborate with your team and contribute to real projects that impact Pinterest
+* Opportunities to interact with leaders and employees across Pinterest and to participate in a variety of optional company events
+
+**What We’re Looking For**
+
+* This position requires current enrollment in a school or education program in which the individual is working towards a Bachelor's or Master’s in Computer Science (CS) or a related technical field
+* Obtain Master’s in Computer Science or a related technical field by June 2028
+* 2-3 years of completed CS classes (Intro to CS and Algorithms, Advanced Algorithms, Operating Systems and Data Structures are all great!)
+* Ability to demonstrate an understanding of computer science fundamentals, including data structures and algorithms
+* Experience with JavaScript, CSS, C++, HTML, Python, Java, or Go as we use a variety of programming languages and tools
+* Non-academic coding experience (i.e. hack-a-thons, code challenges, personal projects, GitHub, Open Source, volunteer coding experience, conference participation, etc.)
+* You have current authorization to work in the US and will not require employer visa sponsorship now or in the future
+* Demonstrated curiosity and a desire to tackle and solve complex problems
+
+**We Offer 2 Internship Start Dates**
+
+* May 18, 2026 - August 7, 2026
+* June 15, 2026 - September 4, 2026
+
+**In-Office Requirement**
+
+* We let the type of work you do guide the collaboration style. That means we're not always working in an office, but we continue to gather for key moments of collaboration and connection.
+* This role will need to be in the office for in-person collaboration [1-2 times per week] and therefore needs to be in a commutable distance from one of the following offices [San Francisco, Palo Alto].
+
+**Relocation Statement:**
+
+* This position may be eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.
+
+At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.
+  
+  
+Information regarding the culture at Pinterest and benefits available for this position can be found here.
+  
+  
+**US based applicants only**
+The minimum and maximum salary for this position is $8,250 - $11,000 monthly.
+  
+  
+**Our Commitment To Inclusion**
+Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support.","Technology, Information and Internet, Software Development, and IT Services and IT Consulting",https://www.linkedin.com/company/pinterest,https://media.licdn.com/dms/image/v2/D4E0BAQFiwsk1pTWN1g/company-logo_100_100/company-logo_100_100/0/1713892956828/pinterest_logo?e=2147483647&v=beta&t=gCdtp7uy_wcK96b83RC0VogNWc9od6d_1iNLbrawiPc,,,,,,,,,,,,"understanding of computer science fundamentals, including data structures and algorithms, JavaScript, CSS, C++, HTML, Python, Java, Go",,,Current enrollment in a Bachelor's or Master’s program in Computer Science or a related technical field. Master's completion required by June 2028 if pursuing Master's.,"$8,250 - $11,000 monthly","['understanding of computer science fundamentals', 'including data structures and algorithms', 'JavaScript', 'CSS', 'C++', 'HTML', 'Python', 'Java', 'Go']","['ds_algos', 'java', 'golang', 'ml', 'python']"
+li-4195259082,linkedin,https://www.linkedin.com/jobs/view/4195259082,,"Software Engineer, Fullstack",Glean,,2025-10-13,fulltime,description,yearly,140000.0,265000.0,USD,False,mid-senior level,Engineering and Information Technology,,,"**About Glean**
+Founded in 2019, Glean is an innovative AI-powered knowledge management platform designed to help organizations quickly find, organize, and share information across their teams. By integrating seamlessly with tools like Google Drive, Slack, and Microsoft Teams, Glean ensures employees can access the right knowledge at the right time, boosting productivity and collaboration. The company’s cutting-edge AI technology simplifies knowledge discovery, making it faster and more efficient for teams to leverage their collective intelligence.
+  
+  
+Glean was born from Founder & CEO Arvind Jain’s deep understanding of the challenges employees face in finding and understanding information at work. Seeing firsthand how fragmented knowledge and sprawling SaaS tools made it difficult to stay productive, he set out to build a better way - an AI-powered enterprise search platform that helps people quickly and intuitively access the information they need. Since then, Glean has evolved into the leading Work AI platform, combining enterprise-grade search, an AI assistant, and powerful application- and agent-building capabilities to fundamentally redefine how employees work.
+  
+  
+**About The Role**
+Glean is looking for creative engineers to own and launch delightful user facing features. In a rapidly growing startup, this entails developing ideas with product managers and designers to best balance engineering constraints with requirements, delivering intuitive experiences that run in modern mobile and desktop browsers.
+  
+  
+**You Will**
+
+* Oversee the entirety of your greenfield features from inception to implementation, experimentation, launch and beyond
+* Work with designers, product managers, data scientists, and other engineers to understand our problem space and create elegant solutions
+* Architect REST APIs that are backed by stable, scalable server side implementations and maximize web client flexibility for rapidly meeting evolving product requirements
+* Write robust code that’s efficient, easy to read, maintain and test
+* Mentor more junior engineers or learn from battle tested ones
+
+**About You**
+
+* BA/BS in computer science, or related degree
+* Experience of building and shipping scalable features across frontend and backend
+* Thrive in a customer-focused, tight-knit and cross-functional environment
+* A proactive and positive attitude to lead, learn, troubleshoot and take ownership of both small tasks and large features
+* A user-centric and empathetic mentality for building products
+* Experience on a consumer grade web app frontend, preferably React based
+* Love authoring easy-to-hold and future-proof REST APIs, OpenAPI is a plus
+* Experience building distributed CRUD level functionality, ideally both SQL and NoSQL
+* Comfortable in or desire to master Golang, Java and TypeScript
+
+**Location:**
+
+* This role is hybrid (3 days a week in either our San Francisco or Palo Alto office)
+
+**Compensation & Benefits**
+The standard base salary range for this position is $140,000 - $265,000 annually. Compensation offered will be determined by factors such as location, level, job-related knowledge, skills, and experience. Certain roles may be eligible for variable compensation, equity, and benefits.
+  
+  
+We offer a comprehensive benefits package including competitive compensation, Medical, Vision, and Dental coverage, generous time-off policy, and the opportunity to contribute to your 401k plan to support your long-term goals. When you join, you'll receive a home office improvement stipend, as well as an annual education and wellness stipends to support your growth and wellbeing. We foster a vibrant company culture through regular events, and provide healthy lunches daily to keep you fueled and focused.
+  
+  
+We are a diverse bunch of people and we want to continue to attract and retain a diverse range of people into our organization. We're committed to an inclusive and diverse company. We do not discriminate based on gender, ethnicity, sexual orientation, religion, civil or family status, age, disability, or race.",Software Development,https://www.linkedin.com/company/gleanwork,https://media.licdn.com/dms/image/v2/C560BAQH8sZuW2WzLDQ/company-logo_100_100/company-logo_100_100/0/1647448995044/gleanwork_logo?e=2147483647&v=beta&t=Aklui211WSSXBgiNgGaLdX9Flcp1jyC4v12thmMnltI,,,,,,,,,,,,"Building and shipping scalable features (frontend and backend), Web app frontend experience, Building distributed CRUD level functionality, Golang, Java, TypeScript","React, OpenAPI, SQL, NoSQL",,"BA/BS in computer science, or related degree","$140,000 - $265,000 annually","['Building and shipping scalable features (frontend and backend)', 'Web app frontend experience', 'Building distributed CRUD level functionality', 'Golang', 'Java', 'TypeScript']","['typescript', 'java', 'golang']"
+li-4083049098,linkedin,https://www.linkedin.com/jobs/view/4083049098,https://nuro.ai/careersitem?gh_jid=6422484&gh_src=bcd22a501us&urlHash=zJlK,"Software Engineer, Map Platform",Nuro,"Mountain View, CA",2025-10-13,fulltime,,,,,,False,mid-senior level,Engineering and Information Technology,,,"**Who We Are**
+Nuro is a self-driving technology company on a mission to make autonomy accessible to all. Founded in 2016, Nuro is building the world’s most scalable driver, combining cutting-edge AI with automotive-grade hardware. Nuro licenses its core technology, the Nuro Driver™, to support a wide range of applications, from robotaxis and commercial fleets to personally owned vehicles. With technology proven over years of self-driving deployments, Nuro gives the automakers and mobility platforms a clear path to AVs at commercial scale, empowering a safer, richer, and more connected future.
+  
+  
+**About The Role**
+The Mapping team in Nuro takes a machine learning first path to unblock geographic capability with lower costs. This team plays a crucial role in the advancement of autonomous driving systems by creating and improving different components in the full lifecycle of ML models for multiple teams in this organization. We are searching for an engineer with experience building reliable and scalable machine learning infrastructure and a strong desire to contribute to the future of robot navigation for logistics and transportation.
+  
+  
+**About The Work**
+
+* Mainly focus on building and improving HD map generation and release pipelines.
+* Develop scalable workflows to manage first party and third party map data.
+* Develop and manage APIs for internal users to access data.
+* Improve and refactor existing workflows to boost efficiency.
+* Engage with other mapping teams to help identify issues and establish long-term relationships that include knowledge sharing.
+
+**About You**
+
+* BS in Computer Science, Robotics or another quantitative area.
+* You have experience in one or more of the following areas: large-scale distributed systems; data storage and processing systems; advanced algorithms using C++ and Python; multithreading, and software performance tuning and optimization.
+* Ability to efficiently develop, debug, and support new technologies in a changing environment.
+* Strong problem-solving skills and ability to write production-quality, clean code.
+
+At Nuro, your base pay is one part of your total compensation package. For this position, the reasonably expected base pay range is between $152,000 and $228,000 for the level at which this job has been scoped. Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills. In the event that you are considered for a different level, a higher or lower pay range would apply. This position is also eligible for an annual performance bonus, equity, and a competitive benefits package.
+  
+  
+*At Nuro, we celebrate differences and are committed to a diverse workplace that fosters inclusion and psychological safety for all employees. Nuro is proud to be an equal opportunity employer and expressly prohibits any form of workplace discrimination based on race, color, religion, gender, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other legally protected characteristics.*",Software Development,https://www.linkedin.com/company/nuro-inc.,https://media.licdn.com/dms/image/v2/C560BAQHahNycmNp6Gg/company-logo_100_100/company-logo_100_100/0/1630638403898/nuro_inc_logo?e=2147483647&v=beta&t=3FVrqvduIGtnaH7-fVEnLalZbqxzzCLA1ALuQ76cgmc,,,,,,,,,,,,"building reliable and scalable machine learning infrastructure, large-scale distributed systems, data storage and processing systems, advanced algorithms, C++, Python, multithreading, software performance tuning and optimization, production-quality code",,,"BS in Computer Science, Robotics or another quantitative area","Base pay range is between $152,000 and $228,000. Also eligible for an annual performance bonus, equity, and a competitive benefits package.","['building reliable and scalable machine learning infrastructure', 'large-scale distributed systems', 'data storage and processing systems', 'advanced algorithms', 'C++', 'Python', 'multithreading', 'software performance tuning and optimization', 'production-quality code']","['ml', 'python', 'ds_algos', 'golang']"
